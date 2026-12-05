@@ -168,26 +168,6 @@ h1, h2, h3 {
   color: var(--accent);
 }
 
-.nav-cta {
-  font-family: var(--mono);
-  font-size: 12px;
-  letter-spacing: .5px;
-  border: 1px solid var(--ink);
-  color: var(--ink);
-  text-decoration: none;
-  padding: 8px 16px;
-  border-radius: 3px;
-  transition: all .25s ease;
-  display: inline-flex;
-  align-items: center;
-}
-
-.nav-cta:hover {
-  background: var(--ink);
-  color: var(--paper);
-  transform: translateY(-2px);
-}
-
 /* HERO */
 
 #hero {
@@ -294,8 +274,6 @@ h1, h2, h3 {
   flex-shrink: 0;
 }
 
-/* HERO HEADLINE */
-
 .hero-name {
   font-size: clamp(26px,4vw,60px);
   font-size: clamp(22px,10.8cqi,64px);
@@ -374,11 +352,7 @@ h1, h2, h3 {
 
 .hero-panel {
   aspect-ratio: 1/1.05;
-  background: linear-gradient(
-    155deg,
-    #14171F 0%,
-    #1F6F5C 130%
-  );
+  background: linear-gradient(155deg,#14171F 0%,#1F6F5C 130%);
   border-radius: 6px;
   position: relative;
   overflow: hidden;
@@ -426,23 +400,13 @@ h1, h2, h3 {
   overflow-wrap: anywhere;
 }
 
-.hero-code .c1 {
-  color: #7fd9c4;
-}
-
-.hero-code .c2 {
-  color: #e8b183;
-}
-
-.hero-code .c3 {
-  color: #9aa4b5;
-}
+.hero-code .c1 { color: #7fd9c4; }
+.hero-code .c2 { color: #e8b183; }
+.hero-code .c3 { color: #9aa4b5; }
 
 .hero-code .indent {
   padding-left: 20px;
 }
-
-/* STACK ALIGNMENT */
 
 .hero-code .stack-line {
   display: flex;
@@ -517,42 +481,29 @@ h1, h2, h3 {
 
 .about-grid {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: minmax(0,1fr) minmax(0,1fr);
   gap: 70px;
+  align-items: start;
 }
 
 .about-text p {
   color: var(--ink-soft);
   font-size: 16px;
-  margin-bottom: 16px;
+  margin-bottom: 20px;
   max-width: 480px;
+  line-height: 1.85;
 }
 
 .about-text strong {
   color: var(--ink);
+  font-weight: 700;
 }
 
-.stat-row {
-  display: flex;
-  gap: 36px;
-  margin-top: 34px;
-  flex-wrap: wrap;
+.about-text p:last-child {
+  margin-bottom: 0;
 }
 
-.stat b {
-  font-family: var(--sans);
-  font-size: 30px;
-  display: block;
-  color: var(--ink);
-}
-
-.stat span {
-  font-family: var(--mono);
-  font-size: 11px;
-  color: var(--muted);
-  text-transform: uppercase;
-  letter-spacing: .5px;
-}
+/* SKILLS */
 
 .skill-block {
   margin-bottom: 22px;
@@ -601,14 +552,32 @@ h1, h2, h3 {
   color: var(--accent);
 }
 
+/* EXPERIENCE TIMELINE */
+
+.timeline-heading {
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  color: var(--muted);
+  font-weight: 700;
+  margin-bottom: 22px;
+}
+
 .timeline {
   margin-top: 8px;
+}
+
+.about-experience {
+  margin-top: 42px;
+  padding-top: 28px;
+  border-top: 1px solid var(--line);
 }
 
 .t-item {
   border-left: 2px solid var(--line);
   padding-left: 20px;
-  padding-bottom: 26px;
+  padding-bottom: 30px;
   position: relative;
 }
 
@@ -628,6 +597,11 @@ h1, h2, h3 {
   border: 2px solid var(--accent);
 }
 
+.t-item.current::before {
+  background: var(--accent);
+  box-shadow: 0 0 0 4px rgba(31,111,92,.12);
+}
+
 .t-date {
   font-family: var(--mono);
   font-size: 11px;
@@ -639,7 +613,8 @@ h1, h2, h3 {
   font-family: var(--sans);
   font-weight: 700;
   font-size: 16px;
-  margin: 4px 0 3px;
+  margin: 5px 0 4px;
+  line-height: 1.5;
 }
 
 .t-co {
@@ -647,10 +622,320 @@ h1, h2, h3 {
   font-weight: 700;
 }
 
+.t-location {
+  font-family: var(--mono);
+  font-size: 11px;
+  color: var(--muted);
+  margin-bottom: 10px;
+}
+
 .t-desc {
   color: var(--ink-soft);
   font-size: 14.5px;
+  line-height: 1.75;
   max-width: 460px;
+}
+
+/* ACADEMIC ACHIEVEMENTS */
+
+.t-award {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  margin-top: 13px;
+  padding: 7px 10px;
+  background: var(--accent-soft);
+  border: 1px solid #c9e2da;
+  border-radius: 5px;
+  color: var(--accent);
+  font-family: var(--mono);
+  font-size: 10.5px;
+  font-weight: 700;
+  line-height: 1.5;
+  white-space: nowrap;
+  max-width: 100%;
+}
+
+.t-award svg {
+  width: 15px;
+  height: 15px;
+  flex-shrink: 0;
+}
+
+/* TECHNICAL ACHIEVEMENTS */
+
+.achievements {
+  margin-top: 80px;
+  padding-top: 46px;
+  border-top: 1px solid #daddd7;
+}
+
+.achievements-header {
+  margin-bottom: 32px;
+}
+
+.achievements-header .eyebrow {
+  margin-bottom: 12px;
+}
+
+.achievements-header h2 {
+  font-size: clamp(28px,4vw,38px);
+  line-height: 1.2;
+  margin-bottom: 12px;
+}
+
+.achievements-header p {
+  color: var(--muted);
+  font-size: 14.5px;
+  max-width: 570px;
+}
+
+.achievements-grid {
+  display: grid;
+  grid-template-columns: repeat(2,minmax(0,1fr));
+  gap: 24px;
+}
+
+.achievement-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding: 30px;
+  background: #ffffff;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 8px 25px rgba(20,23,31,.035);
+  transition: transform .3s ease,
+              box-shadow .3s ease,
+              border-color .3s ease;
+}
+
+.achievement-card:hover {
+  transform: translateY(-5px);
+  border-color: #c9e2da;
+  box-shadow: 0 18px 35px rgba(20,23,31,.075);
+}
+
+.achievement-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 25px;
+}
+
+.achievement-icon {
+  width: 46px;
+  height: 46px;
+  border-radius: 10px;
+  background: var(--accent-soft);
+  border: 1px solid #d8e8e2;
+  color: var(--accent);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.achievement-icon svg {
+  width: 24px;
+  height: 24px;
+}
+
+.achievement-category {
+  font-family: var(--mono);
+  font-size: 10px;
+  font-weight: 700;
+  color: var(--muted);
+  letter-spacing: .8px;
+  text-transform: uppercase;
+}
+
+.achievement-visual {
+  min-height: 210px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  margin-bottom: 25px;
+}
+
+/* PAGESPEED SCORE */
+
+.performance-score {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  font-family: var(--sans);
+  font-weight: 700;
+  font-size: clamp(38px,5vw,56px);
+  line-height: 1;
+  letter-spacing: -2px;
+  margin-bottom: 28px;
+  font-variant-numeric: tabular-nums;
+}
+
+.score-before {
+  color: #9299a3;
+}
+
+.score-after {
+  color: var(--accent);
+}
+
+.score-arrow {
+  color: var(--accent);
+  font-size: 29px;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+
+.performance-bars {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.performance-bar-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-family: var(--mono);
+  font-size: 11px;
+  color: var(--muted);
+  margin-bottom: 7px;
+}
+
+.performance-track {
+  height: 9px;
+  border-radius: 20px;
+  background: #edf0ed;
+  overflow: hidden;
+}
+
+.performance-fill {
+  height: 100%;
+  border-radius: 20px;
+  width: var(--bar-width);
+  transition: width 1.8s cubic-bezier(.16,1,.3,1);
+}
+
+.performance-fill.before {
+  --bar-width: 45%;
+  background: #dda34e;
+}
+
+.performance-fill.after {
+  --bar-width: 90%;
+  background: linear-gradient(90deg,#1F6F5C,#4d9d86);
+}
+
+.js-motion .achievement-card:not(.animated) .performance-fill {
+  width: 0;
+}
+
+/* AI AUTOMATION CIRCLE */
+
+.automation-visual {
+  align-items: center;
+}
+
+.automation-ring {
+  width: 182px;
+  height: 182px;
+  position: relative;
+}
+
+.automation-ring svg {
+  width: 100%;
+  height: 100%;
+  transform: rotate(-90deg);
+  overflow: visible;
+}
+
+.ring-track {
+  fill: none;
+  stroke: #e9f2ef;
+  stroke-width: 10;
+}
+
+.ring-progress {
+  fill: none;
+  stroke: var(--accent);
+  stroke-width: 10;
+  stroke-linecap: round;
+  stroke-dasharray: 100;
+  stroke-dashoffset: 25;
+  transition: stroke-dashoffset 1.8s cubic-bezier(.16,1,.3,1);
+}
+
+.js-motion .achievement-card:not(.animated) .ring-progress {
+  stroke-dashoffset: 100;
+}
+
+.ring-content {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.ring-number {
+  font-family: var(--sans);
+  font-size: 47px;
+  font-weight: 700;
+  line-height: 1.1;
+  color: var(--accent);
+  letter-spacing: -2px;
+  font-variant-numeric: tabular-nums;
+}
+
+.ring-label {
+  font-family: var(--mono);
+  font-size: 9px;
+  letter-spacing: .8px;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-top: 8px;
+}
+
+/* ACHIEVEMENT CONTENT */
+
+.achievement-content {
+  border-top: 1px solid var(--line);
+  padding-top: 23px;
+  flex-grow: 1;
+}
+
+.achievement-content h3 {
+  font-size: 20px;
+  line-height: 1.35;
+  margin-bottom: 10px;
+}
+
+.achievement-content p {
+  font-size: 14px;
+  line-height: 1.75;
+  color: var(--ink-soft);
+  margin-bottom: 18px;
+}
+
+.achievement-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin-top: auto;
+}
+
+.achievement-tag {
+  font-family: var(--mono);
+  font-size: 10px;
+  color: var(--accent);
+  background: var(--accent-soft);
+  border-radius: 20px;
+  padding: 5px 10px;
 }
 
 /* PROJECTS */
@@ -932,6 +1217,23 @@ footer a:hover {
     gap: 50px;
   }
 
+  .about-text p {
+    max-width: 100%;
+  }
+
+  .about-experience {
+    margin-top: 34px;
+  }
+
+  .achievements {
+    margin-top: 55px;
+    padding-top: 36px;
+  }
+
+  .achievement-card {
+    padding: 24px;
+  }
+
   .proj {
     grid-template-columns: 1fr;
   }
@@ -958,6 +1260,27 @@ footer a:hover {
 
   .wrap {
     padding: 0 22px;
+  }
+}
+
+@media (max-width: 600px) {
+
+  .achievements-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .achievement-card {
+    padding: 25px;
+  }
+
+  .achievement-visual {
+    min-height: 190px;
+  }
+
+  .automation-ring {
+    width: 165px;
+    height: 165px;
   }
 }
 
@@ -995,6 +1318,16 @@ footer a:hover {
     font-size: 9px;
     letter-spacing: .1px;
     line-height: 1.5;
+  }
+
+  .t-award {
+    font-size: clamp(8px,2.6vw,10px);
+    gap: 5px;
+    padding: 6px 8px;
+  }
+
+  .achievement-category {
+    font-size: 9px;
   }
 }
 
@@ -1227,77 +1560,199 @@ footer a:hover {
 
     <div class="about-grid">
 
-      <div class="about-text reveal">
+      <!-- ABOUT TEXT AND EXPERIENCE -->
 
-        <p>
-          Ich bin Webentwickler mit
-          <strong>B.Sc. in Computer Engineering (RWTH Aachen)</strong>
-          und über zwei Jahren Praxiserfahrung bei der
-          <strong>Löwenstark Digital Group</strong>,
-          einer der größten Digitalagenturen im DACH Raum.
-          Dort habe ich Onlineshops und Unternehmenswebsites auf
-          WordPress, Shopware, Shopify und TYPO3 technisch betreut,
-          von der ersten Zeile Code bis zum Livegang.
-        </p>
+      <div>
 
-        <p>
-          Regelmäßig arbeite ich mit Shopware, Wordpress und
-          verschiedlicher Systeme: responsive Umsetzung von Designs
-          aus Figma, individuelle Theme und CMS Entwicklung sowie
-          die saubere Integration externer Dienste.
-          Ich arbeite strukturiert, dokumentiere meine Arbeit und
-          bin es gewohnt, als technische Schnittstelle zwischen
-          Design und Marketing zu vermitteln.
-        </p>
+        <div class="about-text reveal">
 
-        <p>
-          Neben klassischer Arbeit im Frontend und Backend
-          (HTML, CSS, PHP, SQL, JavaScript) nutze ich Tools mit
-          künstlicher Intelligenz wie Claude und Cursor gezielt,
-          um Entwicklungsprozesse schneller und zuverlässiger zu machen.
-        </p>
+          <p>
+            Web Developer mit einem
+            <strong>B.Sc. in Computer Engineering von der RWTH Aachen</strong>
+            und Erfahrung aus über 70 Webprojekten unterschiedlicher
+            Größe und Komplexität. Mein Fokus liegt auf moderner
+            Webentwicklung, individuellen technischen Lösungen und
+            der Umsetzung performanter, benutzerfreundlicher Websites.
+          </p>
 
-        <div class="stat-row">
+          <p>
+            Bei <strong>SEOLabs</strong> entwickle und optimiere ich
+            Websites mit Framer, Webflow und WordPress. Mein
+            Aufgabenbereich umfasst die technische Umsetzung von
+            Figma Designs, individuelle Frontend und Backend
+            Entwicklung, die Integration externer Systeme sowie
+            technisches SEO und Performance Optimierung.
+            Durch meine bisherige Agenturerfahrung bringe ich zudem
+            fundierte Kenntnisse in der Entwicklung und Migration
+            komplexer Onlineshops mit.
+          </p>
 
-          <div class="stat">
-            <b>30+</b>
-            <span>Projekte umgesetzt</span>
-          </div>
+          <p>
+            Ein weiterer Schwerpunkt ist die
+            <strong>Entwicklung von KI Agenten und die Automatisierung
+            von Entwicklungsprozessen.</strong>
+            Mit Claude API, ChatGPT, Cursor und n8n entwickle ich
+            individuelle Workflows und setze agentengestützte
+            Webentwicklung gezielt ein, um technische Prozesse
+            effizienter und skalierbarer zu gestalten.
+          </p>
 
-          <div class="stat">
-            <b>2+</b>
-            <span>Jahre Agenturerfahrung</span>
-          </div>
+        </div>
 
-          <div class="stat">
-            <b>5+</b>
-            <span>CMS und Shopsysteme</span>
+        <!-- EXPERIENCE -->
+
+        <div class="about-experience reveal">
+
+          <h4 class="timeline-heading">
+            Berufserfahrung &amp; Ausbildung
+          </h4>
+
+          <div class="timeline">
+
+            <!-- SEOLABS -->
+
+            <div class="t-item current">
+
+              <div class="t-date">
+                17.08.2026 – heute
+              </div>
+
+              <div class="t-role">
+                Web Developer
+                <span class="t-co">
+                  · SEOLabs
+                </span>
+              </div>
+
+              <div class="t-location">
+                München, Deutschland
+              </div>
+
+              <div class="t-desc">
+                Entwicklung und technische Optimierung von über
+                40 Webprojekten mit Framer, Webflow und WordPress.
+                Umsetzung individueller Webdesigns, Integration
+                externer Systeme, technisches SEO, Performance
+                Optimierung sowie Entwicklung von KI Agenten
+                und automatisierten Workflows.
+              </div>
+
+            </div>
+
+            <!-- LÖWENSTARK -->
+
+            <div class="t-item">
+
+              <div class="t-date">
+                01/2024 bis 03/2026
+              </div>
+
+              <div class="t-role">
+                Werkstudent Web Developer
+                <span class="t-co">
+                  · Löwenstark Digital Group
+                </span>
+              </div>
+
+              <div class="t-location">
+                Braunschweig, Deutschland · Remote
+              </div>
+
+              <div class="t-desc">
+                Mitarbeit an über 30 Webprojekten unterschiedlicher
+                Größe mit Shopware, Shopify, TYPO3 und WordPress.
+                Frontend und Backend Entwicklung, technische
+                Umsetzung von Website und Onlineshop Relaunches,
+                API Integrationen, Debugging sowie Performance
+                Verbesserungen von 15 bis 40 %.
+              </div>
+
+            </div>
+
+            <!-- RWTH AACHEN -->
+
+            <div class="t-item">
+
+              <div class="t-date">
+                10/2022 bis 10/2025
+              </div>
+
+              <div class="t-role">
+                B.Sc. Computer Engineering
+                <span class="t-co">
+                  · RWTH Aachen
+                </span>
+              </div>
+
+              <div class="t-location">
+                Aachen, Deutschland
+              </div>
+
+              <div class="t-desc">
+                Abschlussarbeit: Vergleichende Auswertung von
+                Raytracing Werkzeugen für die Simulation
+                drahtloser Netzwerke.
+              </div>
+
+              <!-- DEAN'S LIST -->
+
+              <div class="t-award">
+
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.7"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <circle cx="12" cy="8" r="6"/>
+                  <path d="m8.2 12.7-1.7 8.3 5.5-3 5.5 3-1.7-8.3"/>
+                  <path d="m10 8 1.4 1.4L14 7"/>
+                </svg>
+
+                Dean’s List 2023/2024 &amp; 2024/2025
+
+              </div>
+
+            </div>
+
           </div>
 
         </div>
 
       </div>
 
-      <div class="reveal">
+      <!-- TECH STACK -->
+
+      <div class="about-skills reveal">
+
+        <!-- CMS -->
 
         <div class="skill-block">
 
-          <h4>Plattformen</h4>
+          <h4>CMS &amp; Plattformen</h4>
 
           <div class="chip-set">
-            <span class="chip">WordPress</span>
+            <span class="chip">Framer</span>
             <span class="chip">Webflow</span>
+            <span class="chip">WordPress</span>
+            <span class="chip">Gutenberg</span>
+            <span class="chip">Divi</span>
             <span class="chip">Shopware</span>
             <span class="chip">Shopify</span>
             <span class="chip">TYPO3</span>
-            <span class="chip">Storyblok</span>
           </div>
 
         </div>
 
+        <!-- FRONTEND -->
+
         <div class="skill-block">
 
-          <h4>Frontend</h4>
+          <h4>Frontend Entwicklung</h4>
 
           <div class="chip-set">
             <span class="chip">HTML</span>
@@ -1305,82 +1760,326 @@ footer a:hover {
             <span class="chip">JavaScript (ES6+)</span>
             <span class="chip">Liquid</span>
             <span class="chip">Responsive Design</span>
-            <span class="chip">WCAG</span>
           </div>
 
         </div>
 
+        <!-- BACKEND -->
+
         <div class="skill-block">
 
-          <h4>Backend und Daten</h4>
+          <h4>Backend &amp; Programmiersprachen</h4>
 
           <div class="chip-set">
             <span class="chip">PHP</span>
-            <span class="chip">SQL</span>
-            <span class="chip">REST APIs</span>
             <span class="chip">Python</span>
+            <span class="chip">SQL</span>
+            <span class="chip">C</span>
+            <span class="chip">C++</span>
           </div>
 
         </div>
 
+        <!-- AI AND AUTOMATION -->
+
         <div class="skill-block">
 
-          <h4>Workflow</h4>
+          <h4>KI &amp; Automatisierung</h4>
+
+          <div class="chip-set">
+            <span class="chip">AI Agent Development</span>
+            <span class="chip">Claude API</span>
+            <span class="chip">ChatGPT</span>
+            <span class="chip">Cursor</span>
+            <span class="chip">n8n</span>
+            <span class="chip">Agentic Development</span>
+            <span class="chip">Workflow Automation</span>
+          </div>
+
+        </div>
+
+        <!-- INTEGRATIONS -->
+
+        <div class="skill-block">
+
+          <h4>APIs &amp; Integrationen</h4>
+
+          <div class="chip-set">
+            <span class="chip">REST APIs</span>
+            <span class="chip">API Integration</span>
+            <span class="chip">Frymo</span>
+          </div>
+
+        </div>
+
+        <!-- SEO AND PERFORMANCE -->
+
+        <div class="skill-block">
+
+          <h4>SEO &amp; Performance</h4>
+
+          <div class="chip-set">
+            <span class="chip">Technical SEO</span>
+            <span class="chip">OnPage SEO</span>
+            <span class="chip">PageSpeed Insights</span>
+            <span class="chip">Core Web Vitals</span>
+            <span class="chip">Performance Optimization</span>
+            <span class="chip">CRO</span>
+          </div>
+
+        </div>
+
+        <!-- DESIGN AND WORKFLOW -->
+
+        <div class="skill-block">
+
+          <h4>Design &amp; Workflow</h4>
 
           <div class="chip-set">
             <span class="chip">Figma</span>
             <span class="chip">Git / GitHub</span>
             <span class="chip">Jira</span>
             <span class="chip">Asana</span>
-            <span class="chip">Notion</span>
+            <span class="chip">Debugging</span>
+            <span class="chip">Quality Assurance</span>
           </div>
 
         </div>
 
-        <div class="timeline" style="margin-top:34px;">
+      </div>
 
-          <div class="t-item">
+    </div>
 
-            <div class="t-date">
-              01/2024 bis 03/2026
-            </div>
+    <!-- TECHNICAL ACHIEVEMENTS -->
 
-            <div class="t-role">
-              Web Developer
-              <span class="t-co">
-                · Löwenstark Digital Group
-              </span>
-            </div>
+    <div class="achievements">
 
-            <div class="t-desc">
-              Technische Umsetzung und Betreuung von
-              30+ Onlineshop Frontends. Braunschweig (remote).
-            </div>
+      <div class="achievements-header reveal">
 
-          </div>
-
-          <div class="t-item">
-
-            <div class="t-date">
-              10/2022 bis 10/2025
-            </div>
-
-            <div class="t-role">
-              B.Sc. Computer Engineering
-              <span class="t-co">
-                · RWTH Aachen
-              </span>
-            </div>
-
-            <div class="t-desc">
-              Abschlussarbeit: Vergleichende Auswertung von
-              Raytracing Werkzeugen für die Simulation
-              drahtloser Netzwerke.
-            </div>
-
-          </div>
-
+        <div class="eyebrow">
+          Technische Erfolge
         </div>
+
+        <h2>Messbare Ergebnisse.</h2>
+
+        <p>
+          Konkrete Ergebnisse aus der Webentwicklung,
+          Performance Optimierung und agentengestützten Automatisierung.
+        </p>
+
+      </div>
+
+      <div class="achievements-grid">
+
+        <!-- PAGESPEED CARD -->
+
+        <article class="achievement-card reveal">
+
+          <div class="achievement-top">
+
+            <div class="achievement-icon">
+
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M12 14l4-4"/>
+                <path d="M3.3 18a10 10 0 1 1 17.4 0"/>
+                <path d="M5 18h14"/>
+                <path d="M12 4v2"/>
+                <path d="m5 8 1.5 1.5"/>
+                <path d="m19 8-1.5 1.5"/>
+                <circle cx="12" cy="14" r="1"/>
+              </svg>
+
+            </div>
+
+            <span class="achievement-category">
+              Web Performance
+            </span>
+
+          </div>
+
+          <div class="achievement-visual">
+
+            <div
+              class="performance-score"
+              aria-label="PageSpeed Score von circa 45 auf 90"
+            >
+
+              <span class="score-before">45</span>
+
+              <span class="score-arrow" aria-hidden="true">
+                →
+              </span>
+
+              <span
+                class="score-after"
+                data-achievement-count="90"
+                data-start="45"
+              >90</span>
+
+            </div>
+
+            <div class="performance-bars">
+
+              <div class="performance-bar">
+
+                <div class="performance-bar-head">
+                  <span>Vorher</span>
+                  <span>45 / 100</span>
+                </div>
+
+                <div class="performance-track">
+                  <div class="performance-fill before"></div>
+                </div>
+
+              </div>
+
+              <div class="performance-bar">
+
+                <div class="performance-bar-head">
+                  <span>Nachher</span>
+                  <span>90 / 100</span>
+                </div>
+
+                <div class="performance-track">
+                  <div class="performance-fill after"></div>
+                </div>
+
+              </div>
+
+            </div>
+
+          </div>
+
+          <div class="achievement-content">
+
+            <h3>Google PageSpeed Insights</h3>
+
+            <p>
+              Steigerung der Performance Scores von ca. 45 auf
+              90 Punkte auf mobilen Geräten und Desktop durch
+              gezielte technische Optimierungen.
+            </p>
+
+          </div>
+
+          <div class="achievement-tags">
+            <span class="achievement-tag">Mobile</span>
+            <span class="achievement-tag">Desktop</span>
+            <span class="achievement-tag">Core Web Vitals</span>
+          </div>
+
+        </article>
+
+        <!-- AI AUTOMATION CARD -->
+
+        <article class="achievement-card reveal">
+
+          <div class="achievement-top">
+
+            <div class="achievement-icon">
+
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <rect x="3" y="3" width="7" height="7" rx="1.5"/>
+                <rect x="14" y="14" width="7" height="7" rx="1.5"/>
+                <path d="M17.5 14V9a2 2 0 0 0-2-2H10"/>
+                <path d="M6.5 10v5a2 2 0 0 0 2 2H14"/>
+                <path d="m12 4 3 3-3 3"/>
+              </svg>
+
+            </div>
+
+            <span class="achievement-category">
+              AI &amp; Automation
+            </span>
+
+          </div>
+
+          <div class="achievement-visual automation-visual">
+
+            <div
+              class="automation-ring"
+              aria-label="75 Prozent Zeitersparnis"
+            >
+
+              <svg
+                viewBox="0 0 140 140"
+                xmlns="http://www.w3.org/2000/svg"
+                aria-hidden="true"
+              >
+
+                <circle
+                  class="ring-track"
+                  cx="70"
+                  cy="70"
+                  r="59"
+                />
+
+                <circle
+                  class="ring-progress"
+                  cx="70"
+                  cy="70"
+                  r="59"
+                  pathLength="100"
+                />
+
+              </svg>
+
+              <div class="ring-content">
+
+                <span
+                  class="ring-number"
+                  data-achievement-count="75"
+                  data-start="0"
+                  data-suffix="%"
+                >75%</span>
+
+                <span class="ring-label">
+                  Zeitersparnis
+                </span>
+
+              </div>
+
+            </div>
+
+          </div>
+
+          <div class="achievement-content">
+
+            <h3>Agentengestützte Webentwicklung</h3>
+
+            <p>
+              Reduzierung der Umsetzungszeit pro Seite um ca. 75 %
+              durch den Einsatz von KI Agenten, parallelen
+              Entwicklungsprozessen und automatisierten Workflows.
+            </p>
+
+          </div>
+
+          <div class="achievement-tags">
+            <span class="achievement-tag">AI Agents</span>
+            <span class="achievement-tag">Automation</span>
+            <span class="achievement-tag">Effizienz</span>
+          </div>
+
+        </article>
 
       </div>
 
@@ -1784,7 +2483,7 @@ function startCounters() {
 }
 
 
-/* INITIALIZE COUNTERS */
+/* INITIALIZE HERO COUNTERS */
 
 function initCounters() {
 
@@ -1819,10 +2518,12 @@ if (document.readyState === 'complete') {
 const revealTargets = document.querySelectorAll(
   '#about .eyebrow, ' +
   '#about .about-text, ' +
-  '#about .about-grid > div:last-child, ' +
+  '#about .about-experience, ' +
+  '#about .about-skills, ' +
   '#about .skill-block, ' +
   '#about .t-item, ' +
-  '#about .stat, ' +
+  '#about .achievements-header, ' +
+  '#about .achievement-card, ' +
   '#projects .section-head, ' +
   '#projects .proj, ' +
   '#contact .eyebrow, ' +
@@ -1889,6 +2590,147 @@ if (!reduceMotion && 'IntersectionObserver' in window) {
   document.querySelectorAll('.reveal').forEach(el => {
 
     el.classList.add('in');
+
+  });
+
+}
+
+
+/* TECHNICAL ACHIEVEMENT COUNTERS */
+
+const achievementCards = document.querySelectorAll(
+  '.achievement-card'
+);
+
+function animateAchievementCounter(counter) {
+
+  const target = Number(
+    counter.dataset.achievementCount
+  );
+
+  const initial = Number(
+    counter.dataset.start || 0
+  );
+
+  const suffix = counter.dataset.suffix || '';
+
+  const duration = 1800;
+
+  let startTime = null;
+
+  counter.textContent = initial + suffix;
+
+  function update(timestamp) {
+
+    if (startTime === null) {
+
+      startTime = timestamp;
+
+    }
+
+    const progress = Math.min(
+      (timestamp - startTime) / duration,
+      1
+    );
+
+    const eased = 1 - Math.pow(
+      1 - progress,
+      3
+    );
+
+    const value = Math.round(
+      initial + (target - initial) * eased
+    );
+
+    counter.textContent = value + suffix;
+
+    if (progress < 1) {
+
+      requestAnimationFrame(update);
+
+    } else {
+
+      counter.textContent = target + suffix;
+
+    }
+
+  }
+
+  requestAnimationFrame(update);
+
+}
+
+
+/* TECHNICAL ACHIEVEMENT ANIMATIONS */
+
+function animateAchievementCard(card) {
+
+  if (card.classList.contains('animated')) return;
+
+  card.classList.add('animated');
+
+  card.querySelectorAll(
+    '[data-achievement-count]'
+  ).forEach(counter => {
+
+    animateAchievementCounter(counter);
+
+  });
+
+}
+
+if (
+  !reduceMotion &&
+  'IntersectionObserver' in window
+) {
+
+  achievementCards.forEach(card => {
+
+    card.querySelectorAll(
+      '[data-achievement-count]'
+    ).forEach(counter => {
+
+      counter.textContent =
+        (counter.dataset.start || '0') +
+        (counter.dataset.suffix || '');
+
+    });
+
+  });
+
+  const achievementObserver = new IntersectionObserver(
+
+    (entries, observer) => {
+
+      entries.forEach(entry => {
+
+        if (!entry.isIntersecting) return;
+
+        animateAchievementCard(entry.target);
+
+        observer.unobserve(entry.target);
+
+      });
+
+    },
+
+    {
+      threshold: 0.3
+    }
+
+  );
+
+  achievementCards.forEach(card => {
+
+    achievementObserver.observe(card);
+
+  });
+
+} else {
+
+  achievementCards.forEach(card => {
+
+    card.classList.add('animated');
 
   });
 
