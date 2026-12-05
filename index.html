@@ -300,6 +300,7 @@ h1, h2, h3 {
   margin-bottom: 30px;
   line-height: 1.8;
   max-width: 520px;
+  text-wrap: pretty;
 }
 
 .hero-actions {
@@ -482,15 +483,15 @@ h1, h2, h3 {
 .about-grid {
   display: grid;
   grid-template-columns: minmax(0,1fr) minmax(0,1fr);
-  gap: 70px;
+  gap: 65px;
   align-items: start;
 }
 
 .about-text p {
   color: var(--ink-soft);
   font-size: 16px;
-  margin-bottom: 20px;
-  max-width: 480px;
+  margin-bottom: 22px;
+  max-width: 100%;
   line-height: 1.85;
 }
 
@@ -507,6 +508,10 @@ h1, h2, h3 {
 
 .skill-block {
   margin-bottom: 22px;
+}
+
+.skill-block:last-child {
+  margin-bottom: 0;
 }
 
 .skill-block h4 {
@@ -552,88 +557,135 @@ h1, h2, h3 {
   color: var(--accent);
 }
 
-/* EXPERIENCE TIMELINE */
+/* EXPERIENCE & EDUCATION */
+
+.about-experience {
+  margin-top: 60px;
+  padding-top: 36px;
+  border-top: 1px solid #daddd7;
+}
 
 .timeline-heading {
   font-family: var(--mono);
-  font-size: 11px;
+  font-size: 12px;
+  font-weight: 700;
   letter-spacing: 1.2px;
   text-transform: uppercase;
-  color: var(--muted);
-  font-weight: 700;
-  margin-bottom: 22px;
-}
-
-.timeline {
-  margin-top: 8px;
-}
-
-.about-experience {
-  margin-top: 42px;
-  padding-top: 28px;
-  border-top: 1px solid var(--line);
-}
-
-.t-item {
-  border-left: 2px solid var(--line);
-  padding-left: 20px;
-  padding-bottom: 30px;
-  position: relative;
-}
-
-.t-item:last-child {
-  padding-bottom: 0;
-}
-
-.t-item::before {
-  content: "";
-  position: absolute;
-  left: -6.5px;
-  top: 2px;
-  width: 11px;
-  height: 11px;
-  border-radius: 50%;
-  background: var(--paper-alt);
-  border: 2px solid var(--accent);
-}
-
-.t-item.current::before {
-  background: var(--accent);
-  box-shadow: 0 0 0 4px rgba(31,111,92,.12);
-}
-
-.t-date {
-  font-family: var(--mono);
-  font-size: 11px;
-  color: var(--muted);
-  letter-spacing: .5px;
-}
-
-.t-role {
-  font-family: var(--sans);
-  font-weight: 700;
-  font-size: 16px;
-  margin: 5px 0 4px;
-  line-height: 1.5;
-}
-
-.t-co {
   color: var(--accent);
-  font-weight: 700;
+  margin-bottom: 24px;
 }
 
-.t-location {
+.experience-grid {
+  display: grid;
+  grid-template-columns: repeat(3,minmax(0,1fr));
+  gap: 20px;
+}
+
+.experience-card {
+  position: relative;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  padding: 25px;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  transition: transform .3s ease,
+              border-color .3s ease,
+              box-shadow .3s ease;
+}
+
+.experience-card:hover {
+  transform: translateY(-4px);
+  border-color: #c9e2da;
+  box-shadow: 0 12px 30px rgba(20,23,31,.06);
+}
+
+.experience-card.current {
+  border-top: 3px solid var(--accent);
+  padding-top: 23px;
+}
+
+.experience-date {
+  display: flex;
+  align-items: center;
+  gap: 7px;
   font-family: var(--mono);
   font-size: 11px;
   color: var(--muted);
-  margin-bottom: 10px;
+  margin-bottom: 15px;
 }
 
-.t-desc {
-  color: var(--ink-soft);
-  font-size: 14.5px;
+.experience-card.current .experience-date {
+  color: var(--accent);
+}
+
+.experience-status {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--accent);
+  box-shadow: 0 0 0 3px rgba(31,111,92,.12);
+}
+
+.experience-role {
+  font-family: var(--sans);
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1.4;
+  margin-bottom: 6px;
+}
+
+.experience-company {
+  display: inline-flex;
+  align-items: center;
+  align-self: flex-start;
+  gap: 5px;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--accent);
+  text-decoration: none;
+  line-height: 1.5;
+  margin-bottom: 6px;
+}
+
+.experience-company svg {
+  width: 12px;
+  height: 12px;
+  flex-shrink: 0;
+  opacity: .7;
+  transition: transform .2s ease;
+}
+
+.experience-company:hover svg {
+  transform: translate(2px,-2px);
+  opacity: 1;
+}
+
+a.experience-company:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.experience-location {
+  font-family: var(--mono);
+  font-size: 10px;
+  line-height: 1.5;
+  color: var(--muted);
+  margin-bottom: 18px;
+}
+
+.experience-desc {
+  padding-top: 17px;
+  border-top: 1px solid var(--line);
+  font-size: 14px;
   line-height: 1.75;
-  max-width: 460px;
+  color: var(--ink-soft);
+}
+
+.experience-desc strong {
+  color: var(--ink);
+  font-weight: 700;
 }
 
 /* ACADEMIC ACHIEVEMENTS */
@@ -641,15 +693,16 @@ h1, h2, h3 {
 .t-award {
   display: inline-flex;
   align-items: center;
-  gap: 7px;
-  margin-top: 13px;
-  padding: 7px 10px;
+  align-self: flex-start;
+  gap: 5px;
+  margin-top: 18px;
+  padding: 6px 8px;
   background: var(--accent-soft);
   border: 1px solid #c9e2da;
   border-radius: 5px;
   color: var(--accent);
   font-family: var(--mono);
-  font-size: 10.5px;
+  font-size: 9px;
   font-weight: 700;
   line-height: 1.5;
   white-space: nowrap;
@@ -657,21 +710,29 @@ h1, h2, h3 {
 }
 
 .t-award svg {
-  width: 15px;
-  height: 15px;
+  width: 13px;
+  height: 13px;
   flex-shrink: 0;
 }
 
 /* TECHNICAL ACHIEVEMENTS */
 
 .achievements {
-  margin-top: 80px;
-  padding-top: 46px;
+  margin-top: 60px;
+  padding-top: 40px;
   border-top: 1px solid #daddd7;
 }
 
 .achievements-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 35px;
   margin-bottom: 32px;
+}
+
+.achievements-title {
+  flex-shrink: 0;
 }
 
 .achievements-header .eyebrow {
@@ -681,13 +742,15 @@ h1, h2, h3 {
 .achievements-header h2 {
   font-size: clamp(28px,4vw,38px);
   line-height: 1.2;
-  margin-bottom: 12px;
+  margin-bottom: 0;
 }
 
 .achievements-header p {
   color: var(--muted);
-  font-size: 14.5px;
-  max-width: 570px;
+  font-size: 14px;
+  line-height: 1.7;
+  max-width: 350px;
+  text-align: right;
 }
 
 .achievements-grid {
@@ -1191,6 +1254,26 @@ footer a:hover {
 
 /* RESPONSIVE */
 
+@media (max-width: 1000px) {
+
+  .experience-grid {
+    gap: 14px;
+  }
+
+  .experience-card {
+    padding: 20px;
+  }
+
+  .experience-card.current {
+    padding-top: 18px;
+  }
+
+  .t-award {
+    font-size: 8px;
+    padding: 5px 6px;
+  }
+}
+
 @media (max-width: 860px) {
 
   .hero-grid {
@@ -1214,7 +1297,7 @@ footer a:hover {
 
   .about-grid {
     grid-template-columns: 1fr;
-    gap: 50px;
+    gap: 36px;
   }
 
   .about-text p {
@@ -1222,12 +1305,46 @@ footer a:hover {
   }
 
   .about-experience {
-    margin-top: 34px;
+    margin-top: 40px;
+    padding-top: 30px;
+  }
+
+  .experience-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .experience-card {
+    padding: 25px;
+  }
+
+  .experience-card.current {
+    padding-top: 23px;
+  }
+
+  .t-award {
+    font-size: 10px;
+    padding: 7px 10px;
   }
 
   .achievements {
-    margin-top: 55px;
-    padding-top: 36px;
+    margin-top: 45px;
+    padding-top: 30px;
+  }
+
+  .achievements-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 14px;
+  }
+
+  .achievements-title {
+    flex-shrink: 1;
+  }
+
+  .achievements-header p {
+    text-align: left;
+    max-width: 100%;
   }
 
   .achievement-card {
@@ -1320,8 +1437,16 @@ footer a:hover {
     line-height: 1.5;
   }
 
+  .experience-card {
+    padding: 22px;
+  }
+
+  .experience-card.current {
+    padding-top: 20px;
+  }
+
   .t-award {
-    font-size: clamp(8px,2.6vw,10px);
+    font-size: clamp(8px,2.5vw,10px);
     gap: 5px;
     padding: 6px 8px;
   }
@@ -1415,9 +1540,9 @@ footer a:hover {
         </div>
 
         <p class="hero-role">
-          Ich entwickle moderne, performante Websites und individuelle
-          digitale Lösungen. Von Figma bis zum Livegang, mit technischer
-          Präzision und agentengestützter Entwicklung.
+          Ich entwickle moderne, performante Websites und
+          individuelle digitale Lösungen. Von Figma bis zum
+          Livegang, mit technischer Präzision und KI Agenten.
         </p>
 
         <div class="hero-actions">
@@ -1560,176 +1685,46 @@ footer a:hover {
 
     <div class="about-grid">
 
-      <!-- ABOUT TEXT AND EXPERIENCE -->
+      <!-- ABOUT TEXT -->
 
-      <div>
+      <div class="about-text reveal">
 
-        <div class="about-text reveal">
+        <p>
+          Web Developer mit einem
+          <strong>B.Sc. in Computer Engineering von der RWTH Aachen</strong>
+          und Erfahrung aus <strong>über 70 Webprojekten</strong>
+          unterschiedlicher Größe und Komplexität. Mein Fokus liegt auf
+          moderner Webentwicklung, individuellen technischen Lösungen und
+          der Umsetzung performanter, benutzerfreundlicher Websites.
+        </p>
 
-          <p>
-            Web Developer mit einem
-            <strong>B.Sc. in Computer Engineering von der RWTH Aachen</strong>
-            und Erfahrung aus über 70 Webprojekten unterschiedlicher
-            Größe und Komplexität. Mein Fokus liegt auf moderner
-            Webentwicklung, individuellen technischen Lösungen und
-            der Umsetzung performanter, benutzerfreundlicher Websites.
-          </p>
+        <p>
+          Bei <strong>SEOLabs</strong> entwickle und optimiere ich
+          Websites mit <strong>Framer, Webflow und WordPress.</strong>
+          Mein Aufgabenbereich umfasst die technische Umsetzung von
+          Figma Designs, individuelle Frontend und Backend
+          Entwicklung, die Integration externer Systeme sowie
+          <strong>technisches SEO und Performance Optimierung.</strong>
+          Durch meine bisherige Agenturerfahrung bringe ich zudem
+          fundierte Kenntnisse in der Entwicklung und Migration
+          komplexer Onlineshops mit.
+        </p>
 
-          <p>
-            Bei <strong>SEOLabs</strong> entwickle und optimiere ich
-            Websites mit Framer, Webflow und WordPress. Mein
-            Aufgabenbereich umfasst die technische Umsetzung von
-            Figma Designs, individuelle Frontend und Backend
-            Entwicklung, die Integration externer Systeme sowie
-            technisches SEO und Performance Optimierung.
-            Durch meine bisherige Agenturerfahrung bringe ich zudem
-            fundierte Kenntnisse in der Entwicklung und Migration
-            komplexer Onlineshops mit.
-          </p>
-
-          <p>
-            Ein weiterer Schwerpunkt ist die
-            <strong>Entwicklung von KI Agenten und die Automatisierung
-            von Entwicklungsprozessen.</strong>
-            Mit Claude API, ChatGPT, Cursor und n8n entwickle ich
-            individuelle Workflows und setze agentengestützte
-            Webentwicklung gezielt ein, um technische Prozesse
-            effizienter und skalierbarer zu gestalten.
-          </p>
-
-        </div>
-
-        <!-- EXPERIENCE -->
-
-        <div class="about-experience reveal">
-
-          <h4 class="timeline-heading">
-            Berufserfahrung &amp; Ausbildung
-          </h4>
-
-          <div class="timeline">
-
-            <!-- SEOLABS -->
-
-            <div class="t-item current">
-
-              <div class="t-date">
-                17.08.2026 – heute
-              </div>
-
-              <div class="t-role">
-                Web Developer
-                <span class="t-co">
-                  · SEOLabs
-                </span>
-              </div>
-
-              <div class="t-location">
-                München, Deutschland
-              </div>
-
-              <div class="t-desc">
-                Entwicklung und technische Optimierung von über
-                40 Webprojekten mit Framer, Webflow und WordPress.
-                Umsetzung individueller Webdesigns, Integration
-                externer Systeme, technisches SEO, Performance
-                Optimierung sowie Entwicklung von KI Agenten
-                und automatisierten Workflows.
-              </div>
-
-            </div>
-
-            <!-- LÖWENSTARK -->
-
-            <div class="t-item">
-
-              <div class="t-date">
-                01/2024 bis 03/2026
-              </div>
-
-              <div class="t-role">
-                Werkstudent Web Developer
-                <span class="t-co">
-                  · Löwenstark Digital Group
-                </span>
-              </div>
-
-              <div class="t-location">
-                Braunschweig, Deutschland · Remote
-              </div>
-
-              <div class="t-desc">
-                Mitarbeit an über 30 Webprojekten unterschiedlicher
-                Größe mit Shopware, Shopify, TYPO3 und WordPress.
-                Frontend und Backend Entwicklung, technische
-                Umsetzung von Website und Onlineshop Relaunches,
-                API Integrationen, Debugging sowie Performance
-                Verbesserungen von 15 bis 40 %.
-              </div>
-
-            </div>
-
-            <!-- RWTH AACHEN -->
-
-            <div class="t-item">
-
-              <div class="t-date">
-                10/2022 bis 10/2025
-              </div>
-
-              <div class="t-role">
-                B.Sc. Computer Engineering
-                <span class="t-co">
-                  · RWTH Aachen
-                </span>
-              </div>
-
-              <div class="t-location">
-                Aachen, Deutschland
-              </div>
-
-              <div class="t-desc">
-                Abschlussarbeit: Vergleichende Auswertung von
-                Raytracing Werkzeugen für die Simulation
-                drahtloser Netzwerke.
-              </div>
-
-              <!-- DEAN'S LIST -->
-
-              <div class="t-award">
-
-                <svg
-                  xmlns="http://www.w3.org/2000/svg"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="1.7"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                  aria-hidden="true"
-                >
-                  <circle cx="12" cy="8" r="6"/>
-                  <path d="m8.2 12.7-1.7 8.3 5.5-3 5.5 3-1.7-8.3"/>
-                  <path d="m10 8 1.4 1.4L14 7"/>
-                </svg>
-
-                Dean’s List 2023/2024 &amp; 2024/2025
-
-              </div>
-
-            </div>
-
-          </div>
-
-        </div>
+        <p>
+          Ein weiterer Schwerpunkt ist die
+          <strong>Entwicklung von KI Agenten und die Automatisierung
+          von Entwicklungsprozessen.</strong>
+          Mit Claude API, ChatGPT, Cursor und n8n entwickle ich
+          individuelle Workflows und setze agentengestützte
+          Webentwicklung gezielt ein, um technische Prozesse
+          effizienter und skalierbarer zu gestalten.
+        </p>
 
       </div>
 
       <!-- TECH STACK -->
 
       <div class="about-skills reveal">
-
-        <!-- CMS -->
 
         <div class="skill-block">
 
@@ -1739,16 +1734,12 @@ footer a:hover {
             <span class="chip">Framer</span>
             <span class="chip">Webflow</span>
             <span class="chip">WordPress</span>
-            <span class="chip">Gutenberg</span>
-            <span class="chip">Divi</span>
             <span class="chip">Shopware</span>
             <span class="chip">Shopify</span>
             <span class="chip">TYPO3</span>
           </div>
 
         </div>
-
-        <!-- FRONTEND -->
 
         <div class="skill-block">
 
@@ -1758,13 +1749,10 @@ footer a:hover {
             <span class="chip">HTML</span>
             <span class="chip">CSS / SCSS</span>
             <span class="chip">JavaScript (ES6+)</span>
-            <span class="chip">Liquid</span>
             <span class="chip">Responsive Design</span>
           </div>
 
         </div>
-
-        <!-- BACKEND -->
 
         <div class="skill-block">
 
@@ -1779,8 +1767,6 @@ footer a:hover {
           </div>
 
         </div>
-
-        <!-- AI AND AUTOMATION -->
 
         <div class="skill-block">
 
@@ -1798,8 +1784,6 @@ footer a:hover {
 
         </div>
 
-        <!-- INTEGRATIONS -->
-
         <div class="skill-block">
 
           <h4>APIs &amp; Integrationen</h4>
@@ -1811,8 +1795,6 @@ footer a:hover {
           </div>
 
         </div>
-
-        <!-- SEO AND PERFORMANCE -->
 
         <div class="skill-block">
 
@@ -1829,8 +1811,6 @@ footer a:hover {
 
         </div>
 
-        <!-- DESIGN AND WORKFLOW -->
-
         <div class="skill-block">
 
           <h4>Design &amp; Workflow</h4>
@@ -1840,11 +1820,186 @@ footer a:hover {
             <span class="chip">Git / GitHub</span>
             <span class="chip">Jira</span>
             <span class="chip">Asana</span>
-            <span class="chip">Debugging</span>
             <span class="chip">Quality Assurance</span>
           </div>
 
         </div>
+
+      </div>
+
+    </div>
+
+    <!-- EXPERIENCE & EDUCATION -->
+
+    <div class="about-experience reveal">
+
+      <h4 class="timeline-heading">
+        Berufserfahrung &amp; Ausbildung
+      </h4>
+
+      <div class="experience-grid">
+
+        <!-- SEOLABS -->
+
+        <article class="experience-card current">
+
+          <div class="experience-date">
+
+            <span class="experience-status"></span>
+
+            08/26 – heute
+
+          </div>
+
+          <h3 class="experience-role">
+            Web Developer
+          </h3>
+
+          <a
+            class="experience-company"
+            href="https://seolabs.de/"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="SEOLabs Website öffnen"
+          >
+
+            SEOLabs
+
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M7 17 17 7"/>
+              <path d="M7 7h10v10"/>
+            </svg>
+
+          </a>
+
+          <div class="experience-location">
+            München, Deutschland
+          </div>
+
+          <p class="experience-desc">
+            Entwicklung und technische Optimierung von
+            <strong>über 40 Webprojekten</strong> mit Framer,
+            Webflow und WordPress. Umsetzung individueller
+            Webdesigns, Integration externer Systeme,
+            technisches SEO, Performance Optimierung sowie
+            Entwicklung von KI Agenten und automatisierten
+            Workflows.
+          </p>
+
+        </article>
+
+        <!-- LÖWENSTARK -->
+
+        <article class="experience-card">
+
+          <div class="experience-date">
+            01/2024 bis 03/2026
+          </div>
+
+          <h3 class="experience-role">
+            Werkstudent Web Developer
+          </h3>
+
+          <a
+            class="experience-company"
+            href="https://www.loewenstark.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Löwenstark Website öffnen"
+          >
+
+            Löwenstark Digital Group
+
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M7 17 17 7"/>
+              <path d="M7 7h10v10"/>
+            </svg>
+
+          </a>
+
+          <div class="experience-location">
+            Braunschweig, Deutschland · Remote
+          </div>
+
+          <p class="experience-desc">
+            Mitarbeit an <strong>über 30 Webprojekten</strong>
+            unterschiedlicher Größe mit Shopware, Shopify,
+            TYPO3 und WordPress. Frontend und Backend
+            Entwicklung, technische Umsetzung von Website
+            und Onlineshop Relaunches, API Integrationen,
+            technische Qualitätssicherung sowie
+            <strong>Performance Verbesserungen von 15 bis 40 %.</strong>
+          </p>
+
+        </article>
+
+        <!-- RWTH AACHEN -->
+
+        <article class="experience-card">
+
+          <div class="experience-date">
+            10/2022 bis 10/2025
+          </div>
+
+          <h3 class="experience-role">
+            B.Sc. Computer Engineering
+          </h3>
+
+          <span class="experience-company">
+            RWTH Aachen
+          </span>
+
+          <div class="experience-location">
+            Aachen, Deutschland
+          </div>
+
+          <p class="experience-desc">
+            <strong>Abschlussarbeit:</strong>
+            Vergleichende Auswertung von Raytracing
+            Werkzeugen für die Simulation drahtloser
+            Netzwerke.
+          </p>
+
+          <div class="t-award">
+
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.7"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <circle cx="12" cy="8" r="6"/>
+              <path d="m8.2 12.7-1.7 8.3 5.5-3 5.5 3-1.7-8.3"/>
+              <path d="m10 8 1.4 1.4L14 7"/>
+            </svg>
+
+            Dean’s List 2023/2024 &amp; 2024/2025
+
+          </div>
+
+        </article>
 
       </div>
 
@@ -1856,15 +2011,20 @@ footer a:hover {
 
       <div class="achievements-header reveal">
 
-        <div class="eyebrow">
-          Technische Erfolge
-        </div>
+        <div class="achievements-title">
 
-        <h2>Messbare Ergebnisse.</h2>
+          <div class="eyebrow">
+            Technische Erfolge
+          </div>
+
+          <h2>Messbare Ergebnisse.</h2>
+
+        </div>
 
         <p>
           Konkrete Ergebnisse aus der Webentwicklung,
-          Performance Optimierung und agentengestützten Automatisierung.
+          Performance Optimierung und agentengestützten
+          Automatisierung.
         </p>
 
       </div>
@@ -2487,6 +2647,8 @@ function startCounters() {
 
 function initCounters() {
 
+  if (reduceMotion) return;
+
   counters.forEach(counter => {
 
     counter.textContent =
@@ -2498,19 +2660,7 @@ function initCounters() {
 
 }
 
-if (document.readyState === 'complete') {
-
-  initCounters();
-
-} else {
-
-  window.addEventListener(
-    'load',
-    initCounters,
-    { once: true }
-  );
-
-}
+initCounters();
 
 
 /* SCROLL REVEAL TARGETS */
@@ -2521,7 +2671,7 @@ const revealTargets = document.querySelectorAll(
   '#about .about-experience, ' +
   '#about .about-skills, ' +
   '#about .skill-block, ' +
-  '#about .t-item, ' +
+  '#about .experience-card, ' +
   '#about .achievements-header, ' +
   '#about .achievement-card, ' +
   '#projects .section-head, ' +
