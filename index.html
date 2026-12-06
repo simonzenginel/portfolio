@@ -1508,6 +1508,15 @@ footer a:hover {
 .media-caption{font:12px var(--mono);color:var(--muted);margin:8px 0 0}
 @media(max-width:600px){.blog-showcase{grid-template-columns:1fr}.device-desktop,.device-phone{border-width:3px}.device-phone{border-radius:9px}.proj:hover{transform:none}}
 
+.projects-cta {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 16px;
+  padding: 36px 0 0;
+}
+.projects-cta p { color: var(--ink-soft); font-size: 15px; }
 </style>
 </head>
 
@@ -1524,8 +1533,8 @@ footer a:hover {
 
     <ul class="nav-links">
       <li><a href="#hero">Start</a></li>
-      <li><a href="#about">Über mich</a></li>
       <li><a href="#projects">Projekte</a></li>
+      <li><a href="#about">Über mich</a></li>
       <li><a href="#contact">Kontakt</a></li>
     </ul>
 
@@ -1703,13 +1712,275 @@ footer a:hover {
   </div>
 </section>
 
+<!-- PROJECTS -->
+
+<section id="projects">
+  <div class="wrap">
+
+    <div class="section-head">
+
+      <div>
+
+        <div class="eyebrow">
+          01 · Ausgewählte Projekte
+        </div>
+
+        <h2>
+          Live Projekte aus der<br>Agenturpraxis.
+        </h2>
+
+      </div>
+
+      <p class="section-lede">
+        Ausgewählte Webprojekte mit Fokus auf technische Umsetzung, individuelle Designs und Weiterentwicklung.
+      </p>
+
+    </div>
+
+<div class="proj reveal"><div class="proj-index">01</div><div class="proj-body"><h3>Bodenleger Scholl</h3><div class="proj-sub">SEOLabs · Webflow</div><div class="project-shot project-video"><video muted loop playsinline preload="none" poster="projects/scholl-poster.jpg" data-preview aria-label="Website Vorschau"><source src="projects/scholl.mp4" type="video/mp4"></video><button class="media-toggle" type="button" aria-label="Video abspielen">Abspielen</button></div><ul class="proj-desc">
+          <li>Anpassung der Startseite für eine <strong>Weihnachtsaktion nach Kundenwunsch</strong> in Webflow</li>
+          <li>Technische Integration saisonaler Grafiken, animierter Schneeeffekte und eines individuellen Weihnachtsbanners</li>
+          <li>Entwicklung neuer Unterseiten mit konsistenten Layouts für Desktop und mobile Endgeräte</li>
+          <li>SEO freundliche Seitenstruktur mit klarer Inhaltshierarchie und nutzerorientierter Navigation</li>
+        </ul><div class="proj-chips"><span class="chip on">Webflow</span><span class="chip">Animation</span><span class="chip">Technisches SEO</span></div><a class="proj-link" href="https://www.bodenleger-scholl.de/" target="_blank" rel="noopener">Website ansehen ↗</a></div></div>
+<div class="proj reveal"><div class="proj-index">02</div><div class="proj-body"><h3>I.W.A. Immobilien</h3><div class="proj-sub">SEOLabs · WordPress · Elementor</div><div class="blog-showcase"><div><div class="project-shot"><img src="projects/iwa-blog.jpg" alt="Blog Übersicht" loading="lazy"></div><p class="media-caption">Blog Übersicht</p></div><div><div class="project-shot project-video"><video muted loop playsinline preload="none" poster="projects/iwa-article.jpg" data-preview aria-label="Website Vorschau"><source src="projects/iwa-article.mp4" type="video/mp4"></video><button class="media-toggle" type="button" aria-label="Video abspielen">Abspielen</button></div><p class="media-caption">Ratgeberartikel · Vellmar Einwohner</p></div></div><ul class="proj-desc">
+          <li>Technische Umsetzung der <strong>Blog Übersichtsseite</strong> und einzelner Immobilienratgeber mit WordPress und Elementor</li>
+          <li>Aufbereitung umfangreicher redaktioneller Inhalte mit strukturierten Überschriften, Inhaltsverzeichnissen und Tabellen</li>
+          <li>Einbindung von Infografiken und FAQ Bereichen zur verständlichen Darstellung komplexer Themen</li>
+          <li>Responsive Formatierung der Artikel mit Fokus auf Lesbarkeit und SEO freundliche Inhaltsstruktur</li>
+        </ul><div class="proj-chips"><span class="chip on">WordPress</span><span class="chip">Elementor</span><span class="chip">Blog Development</span></div><a class="proj-link" href="https://iwa-immobilien.de/blog/" target="_blank" rel="noopener">Website ansehen ↗</a></div></div>
+<div class="proj reveal"><div class="proj-index">03</div><div class="proj-body"><h3>High Performance Mail</h3><div class="proj-sub">SEOLabs · Framer</div><div class="project-shot project-video"><video muted loop playsinline preload="none" poster="projects/hpm-neu.jpg" data-preview aria-label="Website Vorschau"><source src="projects/hpm-neu.webm" type="video/webm"></video><button class="media-toggle" type="button" aria-label="Video abspielen">Abspielen</button></div><ul class="proj-desc">
+          <li>Weiterentwicklung der Agenturwebsite in <strong>Framer</strong> durch individuelle Sektionen und neue Seitenlayouts</li>
+          <li>Einsatz des integrierten <strong>Framer KI Agenten</strong> zur Unterstützung der Entwicklung und Anpassung von Website Komponenten</li>
+          <li>Technische Umsetzung interaktiver Elemente und responsiver Layouts für unterschiedliche Bildschirmgrößen</li>
+          <li>Abstimmung neuer Gestaltungselemente auf das bestehende Designsystem der Website</li>
+        </ul><div class="proj-chips"><span class="chip on">Framer</span><span class="chip">KI Agenten</span><span class="chip">UI Development</span><span class="chip">Responsive Design</span></div><a class="proj-link" href="https://high-performance-mail.com/" target="_blank" rel="noopener">Website ansehen ↗</a></div></div>
+<div class="proj reveal"><div class="proj-index">04</div><div class="proj-body"><h3>Brinkmann &amp; Company</h3><div class="proj-sub">SEOLabs · WordPress · Elementor</div><div class="device-showcase"><div class="device-desktop"><img src="projects/brinkmann-desktop.jpg" alt="Brinkmann &amp; Company Desktop" loading="lazy"></div><div class="device-phone"><img src="projects/brinkmann-mobile.jpg" alt="Brinkmann &amp; Company Mobil" loading="lazy"></div></div><ul class="proj-desc">
+          <li>Technische Umsetzung individueller <strong>Website Sektionen</strong> mit Elementor und Anpassung an das bestehende Corporate Design</li>
+          <li>Weiterentwicklung von Seitenlayouts und Navigationselementen mit Fokus auf eine klare Nutzerführung</li>
+          <li>Responsive Anpassung von Inhaltsbereichen, Abständen und Komponenten für Desktop und mobile Endgeräte</li>
+          <li>Visuelle Abstimmung der neuen Elemente mit der bestehenden Immobilienwebsite</li>
+        </ul><div class="proj-chips"><span class="chip on">WordPress</span><span class="chip">Elementor</span><span class="chip">Frontend</span></div><a class="proj-link" href="https://brinkmann-company.de/" target="_blank" rel="noopener">Website ansehen ↗</a></div></div>
+<div class="proj reveal"><div class="proj-index">05</div><div class="proj-body"><h3>AMA Immobilien</h3><div class="proj-sub">SEOLabs · WordPress · Elementor</div><div class="device-showcase"><div class="device-desktop"><img src="projects/ama-desktop.jpg" alt="AMA Immobilien Desktop" loading="lazy"></div><div class="device-phone"><img src="projects/ama-mobile.jpg" alt="AMA Immobilien Mobil" loading="lazy"></div></div><ul class="proj-desc">
+          <li>Entwicklung und Anpassung neuer <strong>Unterseiten und wiederverwendbarer Layouts</strong> mit WordPress und Elementor</li>
+          <li>Technische Weiterentwicklung globaler Website Elemente wie <strong>Header und Footer</strong></li>
+          <li>Responsive Umsetzung von Inhaltsbereichen und interaktiven Komponenten</li>
+          <li>Konsistente Gestaltung wiederkehrender Seitenelemente zur vereinfachten Weiterentwicklung der Website</li>
+        </ul><div class="proj-chips"><span class="chip on">WordPress</span><span class="chip">Elementor</span><span class="chip">Komponenten</span></div><a class="proj-link" href="https://www.amaimmobilien.de/" target="_blank" rel="noopener">Website ansehen ↗</a></div></div>
+    <!-- PROJECT 06 -->
+
+    <div class="proj reveal">
+
+      <div class="proj-index">06</div>
+
+      <div class="proj-body">
+
+        <h3>Gartenmetall</h3>
+
+        <div class="proj-sub">
+          Löwenstark Digital Group · Shopware 6
+        </div>
+
+        <div class="project-shot">
+
+          <img
+            src="gartenmetall.jpg"
+            alt="Screenshot der Gartenmetall Website"
+          >
+
+        </div>
+
+        <ul class="proj-desc">
+          <li>Technische Weiterentwicklung des Onlineshops mit <strong>Shopware 6</strong></li>
+          <li>Anpassung von Frontend Komponenten, CMS Bausteinen und bestehenden Shopfunktionen</li>
+          <li>Bearbeitung und Pflege von Daten mittels <strong>SQL</strong></li>
+          <li>Technische Qualitätssicherung vor dem Livegang sowie strukturierte Abstimmung der Aufgaben über Jira</li>
+        </ul>
+
+        <div class="proj-chips">
+          <span class="chip on">Shopware 6</span>
+          <span class="chip">PHP</span>
+          <span class="chip">SQL</span>
+          <span class="chip">Qualitätssicherung</span>
+        </div>
+
+        <a
+          class="proj-link"
+          href="https://www.gartenmetall.de"
+          target="_blank"
+          rel="noopener"
+        >
+          Website ansehen ↗
+        </a>
+
+      </div>
+
+    </div>
+
+    <!-- PROJECT 07 -->
+
+    <div class="proj reveal">
+
+      <div class="proj-index">07</div>
+
+      <div class="proj-body">
+
+        <h3>Aston Martin Hamburg</h3>
+
+        <div class="proj-sub">
+          Löwenstark Digital Group · WordPress
+        </div>
+
+        <div class="project-shot">
+
+          <img
+            src="aston.jpg"
+            alt="Screenshot der Aston Martin Hamburg Website"
+          >
+
+        </div>
+
+        <ul class="proj-desc">
+          <li>Individuelle Anpassung des WordPress Themes und der Produktdarstellung an die visuelle Markenidentität</li>
+          <li>Technische Umsetzung von Figma Designs in <strong>responsive Komponenten</strong></li>
+          <li>Weiterentwicklung bestehender WordPress Funktionen und Seitenlayouts</li>
+          <li>Abstimmung der Frontend Darstellung auf unterschiedliche Bildschirmgrößen</li>
+        </ul>
+
+        <div class="proj-chips">
+          <span class="chip on">WordPress</span>
+          <span class="chip">PHP</span>
+          <span class="chip">Umsetzung aus Figma</span>
+        </div>
+
+        <a
+          class="proj-link"
+          href="https://astonmartin-hamburg.com"
+          target="_blank"
+          rel="noopener"
+        >
+          Website ansehen ↗
+        </a>
+
+      </div>
+
+    </div>
+
+    <!-- PROJECT 08 -->
+
+    <div class="proj reveal">
+
+      <div class="proj-index">08</div>
+
+      <div class="proj-body">
+
+        <h3>KEW, kochen. essen. wohnen.</h3>
+
+        <div class="proj-sub">
+          Löwenstark Digital Group · Shopware 5 → 6
+        </div>
+
+        <div class="project-shot">
+
+          <img
+            src="kew.jpg"
+            alt="Screenshot der KEW Website"
+          >
+
+        </div>
+
+        <ul class="proj-desc">
+          <li>Mitarbeit am vollständigen Onlineshop Relaunch und Migration von <strong>Shopware 5 auf Shopware 6</strong></li>
+          <li>Neuaufbau der Theme und CMS Struktur für die neue Shopplattform</li>
+          <li>Übernahme und Bereinigung der Produktdaten mittels <strong>SQL</strong></li>
+          <li>Funktionale und visuelle Qualitätssicherung vor dem Livegang</li>
+        </ul>
+
+        <div class="proj-chips">
+          <span class="chip on">Shopware 6</span>
+          <span class="chip">Migration</span>
+          <span class="chip">SQL</span>
+          <span class="chip">Relaunch</span>
+        </div>
+
+        <a
+          class="proj-link"
+          href="https://www.kochen-essen-wohnen.de"
+          target="_blank"
+          rel="noopener"
+        >
+          Website ansehen ↗
+        </a>
+
+      </div>
+
+    </div>
+
+    <!-- PROJECT 09 -->
+
+    <div class="proj reveal">
+
+      <div class="proj-index">09</div>
+
+      <div class="proj-body">
+
+        <h3>Fürstenberg Porzellan</h3>
+
+        <div class="proj-sub">
+          Löwenstark Digital Group · WordPress → Shopware 6
+        </div>
+
+        <div class="project-shot">
+
+          <img
+            src="fuerstenberg.jpg"
+            alt="Screenshot der Fürstenberg Website"
+          >
+
+        </div>
+
+        <ul class="proj-desc">
+          <li>Mitarbeit am Plattform Relaunch von <strong>WordPress auf Shopware 6</strong></li>
+          <li>Technische Umsetzung des responsiven Storefronts auf Basis von Figma Designs</li>
+          <li>Integration externer Dienste für <strong>2 Prozessbereiche: Zahlung und Versand</strong></li>
+          <li>Abstimmung der Storefront Komponenten auf das neue Shoplayout</li>
+        </ul>
+
+        <div class="proj-chips">
+          <span class="chip on">Shopware 6</span>
+          <span class="chip">WordPress</span>
+          <span class="chip">Migration</span>
+          <span class="chip">Externe Integrationen</span>
+        </div>
+
+        <a
+          class="proj-link"
+          href="https://www.fuerstenberg-porzellan.com"
+          target="_blank"
+          rel="noopener"
+        >
+          Website ansehen ↗
+        </a>
+
+      </div>
+
+    </div>
+
+    <div class="projects-cta reveal">
+      <p>Interesse an weiteren Projekten oder meiner Arbeitsweise?</p>
+      <a class="btn btn-solid" href="#contact">Mehr erfahren &rarr;</a>
+    </div>
+
+  </div>
+</section>
+
 <!-- ABOUT -->
 
 <section id="about">
   <div class="wrap">
 
     <div class="eyebrow">
-      01 · Über mich
+      02 · Über mich
     </div>
 
     <div class="about-grid">
@@ -2276,236 +2547,6 @@ footer a:hover {
   </div>
 </section>
 
-<!-- PROJECTS -->
-
-<section id="projects">
-  <div class="wrap">
-
-    <div class="section-head">
-
-      <div>
-
-        <div class="eyebrow">
-          02 · Ausgewählte Projekte
-        </div>
-
-        <h2>
-          Live Projekte aus der<br>Agenturpraxis.
-        </h2>
-
-      </div>
-
-      <p class="section-lede">
-        Ausgewählte Webprojekte mit Fokus auf technische Umsetzung, individuelle Designs und Weiterentwicklung.
-      </p>
-
-    </div>
-
-<div class="proj reveal"><div class="proj-index">01</div><div class="proj-body"><h3>Bodenleger Scholl</h3><div class="proj-sub">SEOLabs · Webflow</div><div class="project-shot project-video"><video muted loop playsinline preload="none" poster="projects/scholl-poster.jpg" data-preview aria-label="Website Vorschau"><source src="projects/scholl.mp4" type="video/mp4"></video><button class="media-toggle" type="button" aria-label="Video abspielen">Abspielen</button></div><ul class="proj-desc"><li>Anpassung der Startseite für eine <strong>Weihnachtsaktion nach Kundenwunsch</strong> in Webflow</li><li>Integration individueller Gestaltungselemente und animierter Schneeeffekte</li><li>Entwicklung neuer Unterseiten mit responsiven Layouts und SEO freundlicher Seitenstruktur</li></ul><div class="proj-chips"><span class="chip on">Webflow</span><span class="chip">Animation</span><span class="chip">Technisches SEO</span></div><a class="proj-link" href="https://www.bodenleger-scholl.de/" target="_blank" rel="noopener">Website ansehen ↗</a></div></div>
-<div class="proj reveal"><div class="proj-index">02</div><div class="proj-body"><h3>I.W.A. Immobilien</h3><div class="proj-sub">SEOLabs · WordPress · Elementor</div><div class="blog-showcase"><div><div class="project-shot"><img src="projects/iwa-blog.jpg" alt="Blog Übersicht" loading="lazy"></div><p class="media-caption">Blog Übersicht</p></div><div><div class="project-shot project-video"><video muted loop playsinline preload="none" poster="projects/iwa-article.jpg" data-preview aria-label="Website Vorschau"><source src="projects/iwa-article.mp4" type="video/mp4"></video><button class="media-toggle" type="button" aria-label="Video abspielen">Abspielen</button></div><p class="media-caption">Ratgeberartikel · Vellmar Einwohner</p></div></div><ul class="proj-desc"><li>Technische Umsetzung der <strong>Blog Übersichtsseite</strong> und einzelner Ratgeberartikel</li><li>Strukturierung redaktioneller Inhalte mit Tabellen, Infografiken und Inhaltsverzeichnissen</li><li>Responsive Aufbereitung der Artikel und ihrer FAQ Bereiche</li></ul><div class="proj-chips"><span class="chip on">WordPress</span><span class="chip">Elementor</span><span class="chip">Blog Development</span></div><a class="proj-link" href="https://iwa-immobilien.de/blog/" target="_blank" rel="noopener">Website ansehen ↗</a></div></div>
-<div class="proj reveal"><div class="proj-index">03</div><div class="proj-body"><h3>High Performance Mail</h3><div class="proj-sub">SEOLabs · Framer</div><div class="project-shot project-video"><video muted loop playsinline preload="none" poster="projects/hpm-neu.jpg" data-preview aria-label="Website Vorschau"><source src="projects/hpm-neu.webm" type="video/webm"></video><button class="media-toggle" type="button" aria-label="Video abspielen">Abspielen</button></div><ul class="proj-desc"><li>Weiterentwicklung der Agenturwebsite mit <strong>Framer</strong></li><li>Technische Umsetzung individueller Sektionen und neuer Layouts</li><li>Integration interaktiver Gestaltungselemente und responsiver Komponenten</li></ul><div class="proj-chips"><span class="chip on">Framer</span><span class="chip">UI Development</span><span class="chip">Responsive Design</span></div><a class="proj-link" href="https://high-performance-mail.com/" target="_blank" rel="noopener">Website ansehen ↗</a></div></div>
-<div class="proj reveal"><div class="proj-index">04</div><div class="proj-body"><h3>Brinkmann &amp; Company</h3><div class="proj-sub">SEOLabs · WordPress · Elementor</div><div class="device-showcase"><div class="device-desktop"><img src="projects/brinkmann-desktop.jpg" alt="Brinkmann &amp; Company Desktop" loading="lazy"></div><div class="device-phone"><img src="projects/brinkmann-mobile.jpg" alt="Brinkmann &amp; Company Mobil" loading="lazy"></div></div><ul class="proj-desc"><li>Technische Umsetzung individueller <strong>Website Sektionen</strong> mit Elementor</li><li>Weiterentwicklung von Seitenlayouts und Navigationselementen</li><li>Anpassung der Darstellung für Desktop und mobile Endgeräte</li></ul><div class="proj-chips"><span class="chip on">WordPress</span><span class="chip">Elementor</span><span class="chip">Frontend</span></div><a class="proj-link" href="https://brinkmann-company.de/" target="_blank" rel="noopener">Website ansehen ↗</a></div></div>
-<div class="proj reveal"><div class="proj-index">05</div><div class="proj-body"><h3>AMA Immobilien</h3><div class="proj-sub">SEOLabs · WordPress · Elementor</div><div class="device-showcase"><div class="device-desktop"><img src="projects/ama-desktop.jpg" alt="AMA Immobilien Desktop" loading="lazy"></div><div class="device-phone"><img src="projects/ama-mobile.jpg" alt="AMA Immobilien Mobil" loading="lazy"></div></div><ul class="proj-desc"><li>Entwicklung und Anpassung von <strong>Unterseiten und wiederverwendbaren Layouts</strong></li><li>Technische Weiterentwicklung globaler Website Elemente wie Header und Footer</li><li>Responsive Umsetzung von Inhaltsbereichen und interaktiven Komponenten</li></ul><div class="proj-chips"><span class="chip on">WordPress</span><span class="chip">Elementor</span><span class="chip">Komponenten</span></div><a class="proj-link" href="https://www.amaimmobilien.de/" target="_blank" rel="noopener">Website ansehen ↗</a></div></div>
-    <!-- PROJECT 06 -->
-
-    <div class="proj reveal">
-
-      <div class="proj-index">06</div>
-
-      <div class="proj-body">
-
-        <h3>Gartenmetall</h3>
-
-        <div class="proj-sub">
-          Löwenstark Digital Group · Shopware 6
-        </div>
-
-        <div class="project-shot">
-
-          <img
-            src="gartenmetall.jpg"
-            alt="Screenshot der Gartenmetall Website"
-          >
-
-        </div>
-
-        <ul class="proj-desc">
-          <li>Technische Weiterentwicklung des Onlineshops mit <strong>Shopware 6</strong></li>
-          <li>Anpassung von Frontend Komponenten, CMS Bausteinen und bestehenden Funktionen</li>
-          <li>Bearbeitung von Daten mittels <strong>SQL</strong></li>
-          <li>Technische Qualitätssicherung vor dem Livegang und Abstimmung über Jira</li>
-        </ul>
-
-        <div class="proj-chips">
-          <span class="chip on">Shopware 6</span>
-          <span class="chip">PHP</span>
-          <span class="chip">SQL</span>
-          <span class="chip">Qualitätssicherung</span>
-        </div>
-
-        <a
-          class="proj-link"
-          href="https://www.gartenmetall.de"
-          target="_blank"
-          rel="noopener"
-        >
-          Website ansehen ↗
-        </a>
-
-      </div>
-
-    </div>
-
-    <!-- PROJECT 07 -->
-
-    <div class="proj reveal">
-
-      <div class="proj-index">07</div>
-
-      <div class="proj-body">
-
-        <h3>Aston Martin Hamburg</h3>
-
-        <div class="proj-sub">
-          Löwenstark Digital Group · WordPress
-        </div>
-
-        <div class="project-shot">
-
-          <img
-            src="aston.jpg"
-            alt="Screenshot der Aston Martin Hamburg Website"
-          >
-
-        </div>
-
-        <ul class="proj-desc">
-          <li>Individuelle Anpassung des WordPress Themes und der Produktdarstellung</li>
-          <li>Umsetzung von Figma Designs in <strong>responsive Komponenten</strong></li>
-          <li>Technische Weiterentwicklung des bestehenden WordPress Systems</li>
-        </ul>
-
-        <div class="proj-chips">
-          <span class="chip on">WordPress</span>
-          <span class="chip">PHP</span>
-          <span class="chip">Umsetzung aus Figma</span>
-        </div>
-
-        <a
-          class="proj-link"
-          href="https://astonmartin-hamburg.com"
-          target="_blank"
-          rel="noopener"
-        >
-          Website ansehen ↗
-        </a>
-
-      </div>
-
-    </div>
-
-    <!-- PROJECT 08 -->
-
-    <div class="proj reveal">
-
-      <div class="proj-index">08</div>
-
-      <div class="proj-body">
-
-        <h3>KEW, kochen. essen. wohnen.</h3>
-
-        <div class="proj-sub">
-          Löwenstark Digital Group · Shopware 5 → 6
-        </div>
-
-        <div class="project-shot">
-
-          <img
-            src="kew.jpg"
-            alt="Screenshot der KEW Website"
-          >
-
-        </div>
-
-        <ul class="proj-desc">
-          <li>Mitarbeit am vollständigen Onlineshop Relaunch und Migration von <strong>Shopware 5 auf Shopware 6</strong></li>
-          <li>Neuaufbau der Theme und CMS Struktur</li>
-          <li>Übernahme und Bereinigung der Produktdaten mittels SQL</li>
-          <li>Funktionale und visuelle Qualitätssicherung vor dem Livegang</li>
-        </ul>
-
-        <div class="proj-chips">
-          <span class="chip on">Shopware 6</span>
-          <span class="chip">Migration</span>
-          <span class="chip">SQL</span>
-          <span class="chip">Relaunch</span>
-        </div>
-
-        <a
-          class="proj-link"
-          href="https://www.kochen-essen-wohnen.de"
-          target="_blank"
-          rel="noopener"
-        >
-          Website ansehen ↗
-        </a>
-
-      </div>
-
-    </div>
-
-    <!-- PROJECT 09 -->
-
-    <div class="proj reveal">
-
-      <div class="proj-index">09</div>
-
-      <div class="proj-body">
-
-        <h3>Fürstenberg Porzellan</h3>
-
-        <div class="proj-sub">
-          Löwenstark Digital Group · WordPress → Shopware 6
-        </div>
-
-        <div class="project-shot">
-
-          <img
-            src="fuerstenberg.jpg"
-            alt="Screenshot der Fürstenberg Website"
-          >
-
-        </div>
-
-        <ul class="proj-desc">
-          <li>Mitarbeit am Plattform Relaunch von <strong>WordPress auf Shopware 6</strong></li>
-          <li>Technische Umsetzung des responsiven Storefronts nach Figma Design</li>
-          <li>Integration externer Dienste für <strong>2 Prozessbereiche: Zahlung und Versand</strong></li>
-        </ul>
-
-        <div class="proj-chips">
-          <span class="chip on">Shopware 6</span>
-          <span class="chip">WordPress</span>
-          <span class="chip">Migration</span>
-          <span class="chip">Externe Integrationen</span>
-        </div>
-
-        <a
-          class="proj-link"
-          href="https://www.fuerstenberg-porzellan.com"
-          target="_blank"
-          rel="noopener"
-        >
-          Website ansehen ↗
-        </a>
-
-      </div>
-
-    </div>
-
-  </div>
-</section>
-
 <!-- CONTACT -->
 
 <section id="contact">
@@ -2697,6 +2738,7 @@ const revealTargets = document.querySelectorAll(
   '#about .achievement-card, ' +
   '#projects .section-head, ' +
   '#projects .proj, ' +
+  '#projects .projects-cta, ' +
   '#contact .eyebrow, ' +
   '#contact h2, ' +
   '#contact .lede, ' +
