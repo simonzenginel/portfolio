@@ -1493,6 +1493,23 @@ footer a:hover {
   }
 }
 
+
+/* PROJECT MEDIA */
+.agency-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;border-bottom:1px solid var(--line);padding:16px 0;margin:28px 0 0;font-family:var(--mono);color:var(--accent);font-size:14px;letter-spacing:.5px}
+.agency-heading span{color:var(--muted);font-size:12px}
+.proj-body{min-width:0}
+.project-video{position:relative;background:#14171f}
+.project-video video{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:contain}
+.project-video .media-toggle{position:absolute;right:12px;bottom:12px;border:1px solid #ffffff80;border-radius:20px;background:#14171fdd;color:white;padding:7px 12px;cursor:pointer;font:inherit;font-size:12px}
+.device-showcase{position:relative;display:flex;align-items:center;gap:0;padding:5% 5% 6%;background:var(--paper-alt);border:1px solid var(--line);border-radius:14px;margin:18px 0 28px;overflow:hidden}
+.device-desktop{width:85%;border:5px solid #22262b;border-radius:10px;overflow:hidden;box-shadow:0 12px 30px #14171f26}
+.device-phone{width:24%;margin-left:-9%;margin-top:9%;z-index:1;border:5px solid #22262b;border-radius:17px;overflow:hidden;box-shadow:0 12px 30px #14171f40}
+.device-showcase img{display:block;width:100%;height:auto}
+.blog-showcase{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:18px 0 28px;align-items:start}
+.blog-showcase .project-shot{margin:0;box-shadow:none}
+.media-caption{font:12px var(--mono);color:var(--muted);margin:8px 0 0}
+@media(max-width:600px){.blog-showcase{grid-template-columns:1fr}.device-desktop,.device-phone{border-width:3px}.device-phone{border-radius:9px}.proj:hover{transform:none}}
+
 </style>
 </head>
 
@@ -2282,17 +2299,24 @@ footer a:hover {
 
       <p class="section-lede">
         Eine Auswahl von Webprojekten, an deren technischer Umsetzung,
-        Weiterentwicklung oder Relaunch ich bei Löwenstark Digital Group
-        und SEOLabs mitgewirkt habe.
+        Weiterentwicklung oder Relaunch ich bei SEOLabs
+        und Löwenstark Digital Group mitgewirkt habe.
       </p>
 
     </div>
 
-    <!-- PROJECT 01 -->
+<h3 class="agency-heading">SEOLabs <span>05 Projekte</span></h3>
+<div class="proj reveal"><div class="proj-index">01</div><div class="proj-body"><h3>Bodenleger Scholl</h3><div class="proj-sub">SEOLabs · Webflow</div><div class="project-shot project-video"><video muted loop playsinline preload="none" poster="projects/scholl-poster.jpg" data-preview aria-label="Website Vorschau"><source src="projects/scholl.mp4" type="video/mp4"></video><button class="media-toggle" type="button" aria-label="Video abspielen">Abspielen</button></div><ul class="proj-desc"><li>Technische Umsetzung eines <strong>saisonalen Weihnachtsdesigns</strong> in Webflow</li><li>Integration festlicher Gestaltungselemente und animierter Schneeeffekte in die bestehende Website</li><li>Responsive Anpassung der saisonalen Darstellung</li></ul><div class="proj-chips"><span class="chip on">Webflow</span><span class="chip">Animation</span><span class="chip">Saisonales Design</span></div><a class="proj-link" href="https://www.bodenleger-scholl.de/" target="_blank" rel="noopener">Website ansehen ↗</a></div></div>
+<div class="proj reveal"><div class="proj-index">02</div><div class="proj-body"><h3>High Performance Mail</h3><div class="proj-sub">SEOLabs · Framer</div><div class="project-shot project-video"><video muted loop playsinline preload="none" poster="projects/hpm-poster.jpg" data-preview aria-label="Website Vorschau"><source src="projects/hpm.mp4" type="video/mp4"></video><button class="media-toggle" type="button" aria-label="Video abspielen">Abspielen</button></div><ul class="proj-desc"><li>Weiterentwicklung der Agenturwebsite mit <strong>Framer</strong></li><li>Technische Umsetzung individueller Sektionen und neuer Layouts</li><li>Integration interaktiver Gestaltungselemente und responsiver Komponenten</li></ul><div class="proj-chips"><span class="chip on">Framer</span><span class="chip">UI Development</span><span class="chip">Responsive Design</span></div><a class="proj-link" href="https://high-performance-mail.com/" target="_blank" rel="noopener">Website ansehen ↗</a></div></div>
+<div class="proj reveal"><div class="proj-index">03</div><div class="proj-body"><h3>Brinkmann &amp; Company</h3><div class="proj-sub">SEOLabs · WordPress · Elementor</div><div class="device-showcase"><div class="device-desktop"><img src="projects/brinkmann-desktop.jpg" alt="Brinkmann &amp; Company Desktop" loading="lazy"></div><div class="device-phone"><img src="projects/brinkmann-mobile.jpg" alt="Brinkmann &amp; Company Mobil" loading="lazy"></div></div><ul class="proj-desc"><li>Technische Umsetzung individueller <strong>Website Sektionen</strong> mit Elementor</li><li>Weiterentwicklung von Seitenlayouts und Navigationselementen</li><li>Anpassung der Darstellung für Desktop und mobile Endgeräte</li></ul><div class="proj-chips"><span class="chip on">WordPress</span><span class="chip">Elementor</span><span class="chip">Frontend</span></div><a class="proj-link" href="https://brinkmann-company.de/" target="_blank" rel="noopener">Website ansehen ↗</a></div></div>
+<div class="proj reveal"><div class="proj-index">04</div><div class="proj-body"><h3>AMA Immobilien</h3><div class="proj-sub">SEOLabs · WordPress · Elementor</div><div class="device-showcase"><div class="device-desktop"><img src="projects/ama-desktop.jpg" alt="AMA Immobilien Desktop" loading="lazy"></div><div class="device-phone"><img src="projects/ama-mobile.jpg" alt="AMA Immobilien Mobil" loading="lazy"></div></div><ul class="proj-desc"><li>Entwicklung und Anpassung von <strong>Unterseiten und wiederverwendbaren Layouts</strong></li><li>Technische Weiterentwicklung globaler Website Elemente wie Header und Footer</li><li>Responsive Umsetzung von Inhaltsbereichen und interaktiven Komponenten</li></ul><div class="proj-chips"><span class="chip on">WordPress</span><span class="chip">Elementor</span><span class="chip">Komponenten</span></div><a class="proj-link" href="https://www.amaimmobilien.de/" target="_blank" rel="noopener">Website ansehen ↗</a></div></div>
+<div class="proj reveal"><div class="proj-index">05</div><div class="proj-body"><h3>I.W.A. Immobilien</h3><div class="proj-sub">SEOLabs · WordPress · Elementor</div><div class="blog-showcase"><div><div class="project-shot"><img src="projects/iwa-blog.jpg" alt="Blog Übersicht" loading="lazy"></div><p class="media-caption">Blog Übersicht</p></div><div><div class="project-shot project-video"><video muted loop playsinline preload="none" poster="projects/iwa-article.jpg" data-preview aria-label="Website Vorschau"><source src="projects/iwa-article.mp4" type="video/mp4"></video><button class="media-toggle" type="button" aria-label="Video abspielen">Abspielen</button></div><p class="media-caption">Ratgeberartikel · Vellmar Einwohner</p></div></div><ul class="proj-desc"><li>Technische Umsetzung der <strong>Blog Übersichtsseite</strong> und einzelner Ratgeberartikel</li><li>Strukturierung redaktioneller Inhalte mit Tabellen, Infografiken und Inhaltsverzeichnissen</li><li>Responsive Aufbereitung der Artikel und ihrer FAQ Bereiche</li></ul><div class="proj-chips"><span class="chip on">WordPress</span><span class="chip">Elementor</span><span class="chip">Blog Development</span></div><a class="proj-link" href="https://iwa-immobilien.de/blog/" target="_blank" rel="noopener">Website ansehen ↗</a></div></div>
+<h3 class="agency-heading">Löwenstark Digital Group <span>04 Projekte</span></h3>
+    <!-- PROJECT 06 -->
 
     <div class="proj reveal">
 
-      <div class="proj-index">01</div>
+      <div class="proj-index">06</div>
 
       <div class="proj-body">
 
@@ -2338,11 +2362,11 @@ footer a:hover {
 
     </div>
 
-    <!-- PROJECT 02 -->
+    <!-- PROJECT 07 -->
 
     <div class="proj reveal">
 
-      <div class="proj-index">02</div>
+      <div class="proj-index">07</div>
 
       <div class="proj-body">
 
@@ -2386,11 +2410,11 @@ footer a:hover {
 
     </div>
 
-    <!-- PROJECT 03 -->
+    <!-- PROJECT 08 -->
 
     <div class="proj reveal">
 
-      <div class="proj-index">03</div>
+      <div class="proj-index">08</div>
 
       <div class="proj-body">
 
@@ -2436,11 +2460,11 @@ footer a:hover {
 
     </div>
 
-    <!-- PROJECT 04 -->
+    <!-- PROJECT 09 -->
 
     <div class="proj reveal">
 
-      <div class="proj-index">04</div>
+      <div class="proj-index">09</div>
 
       <div class="proj-body">
 
@@ -2996,6 +3020,23 @@ document.querySelectorAll('a[href^="#"]').forEach(link => {
 
   });
 
+});
+
+
+/* Play previews only while visible; respect reduced motion. */
+const previewVideos = document.querySelectorAll('video[data-preview]');
+const previewObserver = 'IntersectionObserver' in window ? new IntersectionObserver(entries => {
+  entries.forEach(({target:v,isIntersecting}) => {
+    if (!isIntersecting) v.pause();
+    else if (!reduceMotion && v.dataset.manualPause !== 'true') v.play().catch(()=>{});
+  });
+},{threshold:0.35}) : null;
+previewVideos.forEach(v=>{
+  const b=v.parentElement.querySelector('.media-toggle');
+  const update=()=>{b.textContent=v.paused?'Abspielen':'Pause';b.setAttribute('aria-label',v.paused?'Video abspielen':'Video pausieren');};
+  v.addEventListener('play',update);v.addEventListener('pause',update);
+  b.addEventListener('click',()=>{if(v.paused){v.dataset.manualPause='false';v.play().catch(()=>{});}else{v.dataset.manualPause='true';v.pause();}});
+  if(previewObserver) previewObserver.observe(v);
 });
 
 </script>
