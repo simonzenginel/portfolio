@@ -1517,6 +1517,39 @@ footer a:hover {
   padding: 36px 0 0;
 }
 .projects-cta p { color: var(--ink-soft); font-size: 15px; }
+
+/* Final layout refinements */
+#hero, #about { background: #fff; }
+#projects { background: var(--paper-alt); }
+#about { border-top: 0; border-bottom: 0; }
+h1, h2, h3 { line-height: 1.15; }
+#projects .section-head { margin-bottom: 24px; padding-bottom: 30px; border-bottom: 1px solid #d8dcd7; align-items: flex-end; }
+#projects .section-lede { text-wrap: pretty; }
+#projects .section-head + .proj { padding-top: 26px; }
+#contact { padding-bottom: 36px; }
+.contact-intro { display: grid; grid-template-columns: minmax(0,1.3fr) minmax(0,1fr); gap: 48px; align-items: center; margin-bottom: 38px; }
+#contact h2 { margin-bottom: 20px; text-wrap: balance; }
+#contact .lede { margin-bottom: 0; color: #b9bdc4; }
+.network-card { border: 1px solid #41454d; border-radius: 8px; padding: 28px; display: flex; flex-direction: column; gap: 12px; text-decoration: none; transition: border-color .2s, background .2s; }
+.network-card:hover { border-color: #7fd9c4; background: rgba(255,255,255,.025); }
+.network-label { font: 11px var(--mono); letter-spacing: 1.2px; color: #7fd9c4; }
+.network-card h3 { font-size: 23px; }
+.network-card p { color: #b9bdc4; font-size: 14px; }
+.network-action { border-top: 1px solid #41454d; padding-top: 14px; color: #7fd9c4; font-weight: 600; font-size: 14px; }
+.contact-icon { width: 23px; height: 23px; color: #7fd9c4; margin-bottom: 12px; }
+#contact .c-card { min-width: 0; }
+#contact .c-card a { overflow-wrap: anywhere; }
+#contact .c-card h4 { color: #aeb2ba; }
+#contact footer { display: grid; gap: 24px; margin-top: 46px; padding-top: 28px; color: #aeb2ba; }
+.footer-main, .footer-bottom { display: flex; justify-content: space-between; align-items: center; gap: 20px; flex-wrap: wrap; }
+.footer-brand h3 { color: #fafaf9; font-size: 21px; margin-bottom: 8px; }
+.footer-brand p { font-family: var(--body); font-size: 14px; }
+.footer-credit { color: #7fd9c4; margin-top: 6px; }
+.footer-nav { display: flex; gap: 18px; flex-wrap: wrap; }
+.footer-nav a, .back-top { color: #fafaf9; text-decoration: none; }
+.back-top { border: 1px solid #41454d; border-radius: 5px; padding: 8px 12px; }
+@media(max-width:860px) { .contact-intro { grid-template-columns: 1fr; gap: 26px; } #projects .section-head { margin-bottom: 12px; padding-bottom: 22px; } }
+@media(max-width:600px) { .network-card { padding: 22px; } .footer-main { align-items: flex-start; flex-direction: column; } .footer-bottom { gap: 12px; } }
 </style>
 </head>
 
@@ -1732,7 +1765,7 @@ footer a:hover {
       </div>
 
       <p class="section-lede">
-        Ausgewählte Webprojekte mit Fokus auf technische Umsetzung, individuelle Designs und Weiterentwicklung.
+        Einblicke in ausgewählte Kundenprojekte aus meiner Agenturpraxis. Von individuellen Webdesigns und responsiver Entwicklung bis hin zu technischen Optimierungen und KI gestützten Lösungen.
       </p>
 
     </div>
@@ -2556,20 +2589,25 @@ footer a:hover {
       03 · Kontakt
     </div>
 
-    <h2>
-      Lass uns über eine Zusammenarbeit sprechen.
-    </h2>
-
-    <p class="lede">
-      Ich bin offen für neue Aufgaben im Bereich Webentwicklung,
-      ob Festanstellung, Projekt oder Freelance.
-    </p>
+    <div class="contact-intro">
+      <div>
+        <h2>Lass uns in Kontakt bleiben.</h2>
+        <p class="lede">Ich freue mich auf fachlichen Austausch, neue Perspektiven und spannende Gespräche rund um Webentwicklung und KI.</p>
+      </div>
+      <a class="network-card" href="https://linkedin.com/in/simon-zenginel" target="_blank" rel="noopener">
+        <span class="network-label">BERUFLICHES NETZWERK</span>
+        <svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 3h16a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1zm3 6v9h3V9H7zm1.5-4A1.5 1.5 0 1 0 8.5 8a1.5 1.5 0 0 0 0-3zM12 9v9h3v-5c0-2 3-2 3 0v5h3v-6c0-4-4-4-6-2V9z"/></svg>
+        <h3>Simon Zenginel</h3>
+        <p>Head of Web Development · SEOLabs</p>
+        <span class="network-action">Auf LinkedIn vernetzen ↗</span>
+      </a>
+    </div>
 
     <div class="contact-grid">
 
       <div class="c-card">
 
-        <h4>E Mail</h4>
+        <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><h4>E-Mail</h4>
 
         <a href="mailto:simonzenginel@gmail.com">
           simonzenginel@gmail.com
@@ -2579,7 +2617,7 @@ footer a:hover {
 
       <div class="c-card">
 
-        <h4>Telefon</h4>
+        <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 18 18 0 0 1-8-2.8 18 18 0 0 1-5.5-5.5 18 18 0 0 1-2.8-8A2 2 0 0 1 5.5 3h3l2 5-2 2a14 14 0 0 0 5.5 5.5l2-2z"/></svg><h4>Telefon</h4>
 
         <a href="tel:+491782832381">
           +49 178 283 2381
@@ -2589,7 +2627,7 @@ footer a:hover {
 
       <div class="c-card">
 
-        <h4>Standort</h4>
+        <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0z"/><circle cx="12" cy="10" r="2.5"/></svg><h4>Standort</h4>
 
         <p>Aachen, Deutschland</p>
 
@@ -2598,23 +2636,22 @@ footer a:hover {
     </div>
 
     <footer>
-
-      <div>
-        © 2026 Simon Zenginel
+      <div class="footer-main">
+        <div class="footer-brand">
+          <h3>Simon Zenginel</h3>
+          <p>Webentwicklung &amp; KI Agenten</p>
+          <p class="footer-credit">Eigenständig gestaltet und entwickelt.</p>
+        </div>
+        <nav class="footer-nav" aria-label="Footer Navigation">
+          <a href="#projects">Projekte</a>
+          <a href="#about">Über mich</a>
+          <a href="#contact">Kontakt</a>
+        </nav>
       </div>
-
-      <div>
-
-        <a
-          href="https://linkedin.com/in/simon-zenginel"
-          target="_blank"
-          rel="noopener"
-        >
-          linkedin.com/in/simon-zenginel
-        </a>
-
+      <div class="footer-bottom">
+        <span>© 2027 Simon Zenginel</span>
+        <a class="back-top" href="#hero">Nach oben ↑</a>
       </div>
-
     </footer>
 
   </div>
@@ -2743,6 +2780,7 @@ const revealTargets = document.querySelectorAll(
   '#contact h2, ' +
   '#contact .lede, ' +
   '#contact .c-card, ' +
+  '#contact .network-card, ' +
   '#contact footer'
 );
 
