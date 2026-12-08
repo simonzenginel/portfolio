@@ -4,8 +4,37 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Simon Zenginel · Web Developer</title>
+<meta name="description" content="Simon Zenginel – Webentwickler aus Aachen. Moderne, performante Websites und individuelle digitale Lösungen, von Figma bis zum Livegang, mit technischer Präzision und KI Agenten.">
+<link rel="canonical" href="https://simonzenginel.github.io/portfolio/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#FAFAF9">
+
+<!-- Vorschau beim Teilen (LinkedIn, WhatsApp, X usw.) -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="de_DE">
+<meta property="og:site_name" content="Simon Zenginel">
+<meta property="og:title" content="Simon Zenginel · Web Developer">
+<meta property="og:description" content="Simon Zenginel – Webentwickler aus Aachen. Moderne, performante Websites und individuelle digitale Lösungen, von Figma bis zum Livegang, mit technischer Präzision und KI Agenten.">
+<meta property="og:url" content="https://simonzenginel.github.io/portfolio/">
+<meta property="og:image" content="https://simonzenginel.github.io/portfolio/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Simon Zenginel · Webentwicklung mit System">
+<meta name="twitter:card" content="summary_large_image">
+
+<!-- Schriften (lokal gehostet, keine Verbindung zu Google) -->
+<link rel="preload" href="fonts/poppins-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/jetbrains-mono-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 
 <style>
+/* SCHRIFTEN */
+@font-face { font-family: 'Poppins'; font-style: normal; font-weight: 400; font-display: swap; src: url('fonts/poppins-latin-400-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Poppins'; font-style: normal; font-weight: 600; font-display: swap; src: url('fonts/poppins-latin-600-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Poppins'; font-style: normal; font-weight: 700; font-display: swap; src: url('fonts/poppins-latin-700-normal.woff2') format('woff2'); }
+@font-face { font-family: 'JetBrains Mono'; font-style: normal; font-weight: 400; font-display: swap; src: url('fonts/jetbrains-mono-latin-400-normal.woff2') format('woff2'); }
+@font-face { font-family: 'JetBrains Mono'; font-style: normal; font-weight: 700; font-display: swap; src: url('fonts/jetbrains-mono-latin-700-normal.woff2') format('woff2'); }
+
 :root {
   --ink: #14171F;
   --ink-soft: #40454F;
@@ -1557,6 +1586,9 @@ h1, h2, h3 { line-height: 1.15; }
 #contact .footer-actions { display: flex; flex-direction: column; align-items: flex-end; gap: 18px; }
 #contact .footer-nav { position: static; width: auto; height: auto; background: transparent; padding: 0; border: 0; box-shadow: none; justify-content: flex-end; }
 #contact .footer-bottom { width: 100%; }
+.footer-legal { display: flex; gap: 18px; }
+.footer-legal a { color: #aeb2ba; text-decoration: none; transition: color .2s ease; }
+.footer-legal a:hover { color: #fafaf9; }
 @media (min-width:861px) { main p, section p, .proj-desc li, .experience-desc { text-wrap: pretty; } section h1, section h2, section h3 { text-wrap: balance; } }
 @media (max-width:600px) { #contact .footer-main { grid-template-columns: 1fr; } #contact .footer-actions { align-items: flex-start; } }
 /* MOBILE NAVIGATION (Hamburger) */
@@ -1800,31 +1832,31 @@ h1, h2, h3 { line-height: 1.15; }
 
     </div>
 
-<div class="proj reveal"><div class="proj-index">01</div><div class="proj-body"><h3>Bodenleger Scholl</h3><div class="proj-sub">SEOLabs · Webflow</div><div class="project-shot project-video"><video muted loop playsinline preload="none" poster="projects/scholl-poster.jpg" data-preview aria-label="Website Vorschau"><source src="projects/scholl.mp4" type="video/mp4"></video><button class="media-toggle" type="button" aria-label="Video abspielen">Abspielen</button></div><ul class="proj-desc">
+<div class="proj reveal"><div class="proj-index">01</div><div class="proj-body"><h3>Bodenleger Scholl</h3><div class="proj-sub">SEOLabs · Webflow</div><div class="project-shot project-video"><video muted loop playsinline preload="none" poster="projects/scholl-poster.webp" data-preview aria-label="Website Vorschau"><source src="projects/scholl.mp4" type="video/mp4"></video><button class="media-toggle" type="button" aria-label="Video abspielen">Abspielen</button></div><ul class="proj-desc">
           <li>Anpassung der Startseite für eine <strong>Weihnachtsaktion nach Kundenwunsch</strong> in&nbsp;Webflow</li>
           <li>Technische Integration saisonaler Grafiken, animierter Schneeeffekte und eines individuellen&nbsp;Weihnachtsbanners</li>
           <li>Entwicklung neuer Unterseiten mit konsistenten Layouts für Desktop und mobile&nbsp;Endgeräte</li>
           <li>SEO freundliche Seitenstruktur mit klarer Inhaltshierarchie und nutzerorientierter&nbsp;Navigation</li>
         </ul><div class="proj-chips"><span class="chip on">Webflow</span><span class="chip">Animation</span><span class="chip">Technisches SEO</span></div><a class="proj-link" href="https://www.bodenleger-scholl.de/" target="_blank" rel="noopener">Website ansehen ↗</a></div></div>
-<div class="proj reveal"><div class="proj-index">02</div><div class="proj-body"><h3>I.W.A. Immobilien</h3><div class="proj-sub">SEOLabs · WordPress · Elementor</div><div class="blog-showcase"><div><div class="project-shot"><img src="projects/iwa-blog.jpg" alt="Blog Übersicht" loading="lazy"></div><p class="media-caption">Blog&nbsp;Übersicht</p></div><div><div class="project-shot project-video"><video muted loop playsinline preload="none" poster="projects/iwa-article.jpg" data-preview aria-label="Website Vorschau"><source src="projects/iwa-article.mp4" type="video/mp4"></video><button class="media-toggle" type="button" aria-label="Video abspielen">Abspielen</button></div><p class="media-caption">Ratgeberartikel · Vellmar&nbsp;Einwohner</p></div></div><ul class="proj-desc">
+<div class="proj reveal"><div class="proj-index">02</div><div class="proj-body"><h3>I.W.A. Immobilien</h3><div class="proj-sub">SEOLabs · WordPress · Elementor</div><div class="blog-showcase"><div><div class="project-shot"><img src="projects/iwa-blog.webp" width="1440" height="900" alt="Blog Übersicht" loading="lazy"></div><p class="media-caption">Blog&nbsp;Übersicht</p></div><div><div class="project-shot project-video"><video muted loop playsinline preload="none" poster="projects/iwa-article.webp" data-preview aria-label="Website Vorschau"><source src="projects/iwa-article.mp4" type="video/mp4"></video><button class="media-toggle" type="button" aria-label="Video abspielen">Abspielen</button></div><p class="media-caption">Ratgeberartikel · Vellmar&nbsp;Einwohner</p></div></div><ul class="proj-desc">
           <li>Technische Umsetzung der <strong>Blog Übersichtsseite</strong> und einzelner Immobilienratgeber mit WordPress und&nbsp;Elementor</li>
           <li>Aufbereitung umfangreicher redaktioneller Inhalte mit strukturierten Überschriften, Inhaltsverzeichnissen und&nbsp;Tabellen</li>
           <li>Einbindung von Infografiken und FAQ Bereichen zur verständlichen Darstellung komplexer&nbsp;Themen</li>
           <li>Responsive Formatierung der Artikel mit Fokus auf Lesbarkeit und SEO freundliche&nbsp;Inhaltsstruktur</li>
         </ul><div class="proj-chips"><span class="chip on">WordPress</span><span class="chip">Elementor</span><span class="chip">Blog Development</span></div><a class="proj-link" href="https://iwa-immobilien.de/blog/" target="_blank" rel="noopener">Website ansehen ↗</a></div></div>
-<div class="proj reveal"><div class="proj-index">03</div><div class="proj-body"><h3>High Performance Mail</h3><div class="proj-sub">SEOLabs · Framer</div><div class="project-shot project-video"><video muted loop playsinline preload="none" poster="projects/hpm-neu.jpg" data-preview aria-label="Website Vorschau"><source src="projects/hpm-neu.webm" type="video/webm"></video><button class="media-toggle" type="button" aria-label="Video abspielen">Abspielen</button></div><ul class="proj-desc">
+<div class="proj reveal"><div class="proj-index">03</div><div class="proj-body"><h3>High Performance Mail</h3><div class="proj-sub">SEOLabs · Framer</div><div class="project-shot project-video"><video muted loop playsinline preload="none" poster="projects/hpm-neu.webp" data-preview aria-label="Website Vorschau"><source src="projects/hpm-neu.mp4" type="video/mp4"></video><button class="media-toggle" type="button" aria-label="Video abspielen">Abspielen</button></div><ul class="proj-desc">
           <li>Weiterentwicklung der Agenturwebsite in <strong>Framer</strong> durch individuelle Sektionen und neue&nbsp;Seitenlayouts</li>
           <li>Einsatz des integrierten <strong>Framer KI Agenten</strong> zur Unterstützung der Entwicklung und Anpassung von Website&nbsp;Komponenten</li>
           <li>Technische Umsetzung interaktiver Elemente und responsiver Layouts für unterschiedliche&nbsp;Bildschirmgrößen</li>
           <li>Abstimmung neuer Gestaltungselemente auf das bestehende Designsystem der&nbsp;Website</li>
         </ul><div class="proj-chips"><span class="chip on">Framer</span><span class="chip">KI Agenten</span><span class="chip">UI Development</span><span class="chip">Responsive Design</span></div><a class="proj-link" href="https://high-performance-mail.com/" target="_blank" rel="noopener">Website ansehen ↗</a></div></div>
-<div class="proj reveal"><div class="proj-index">04</div><div class="proj-body"><h3>Brinkmann &amp; Company</h3><div class="proj-sub">SEOLabs · WordPress · Elementor</div><div class="device-showcase"><div class="device-desktop"><img src="projects/brinkmann-desktop.jpg" alt="Brinkmann &amp; Company Desktop" loading="lazy"></div><div class="device-phone"><img src="projects/brinkmann-mobile.jpg" alt="Brinkmann &amp; Company Mobil" loading="lazy"></div></div><ul class="proj-desc">
+<div class="proj reveal"><div class="proj-index">04</div><div class="proj-body"><h3>Brinkmann &amp; Company</h3><div class="proj-sub">SEOLabs · WordPress · Elementor</div><div class="device-showcase"><div class="device-desktop"><img src="projects/brinkmann-desktop.webp" width="1440" height="900" alt="Brinkmann &amp; Company Desktop" loading="lazy"></div><div class="device-phone"><img src="projects/brinkmann-mobile.webp" width="780" height="1328" alt="Brinkmann &amp; Company Mobil" loading="lazy"></div></div><ul class="proj-desc">
           <li>Technische Umsetzung individueller <strong>Website Sektionen</strong> mit Elementor und Anpassung an das bestehende Corporate&nbsp;Design</li>
           <li>Weiterentwicklung von Seitenlayouts und Navigationselementen mit Fokus auf eine klare&nbsp;Nutzerführung</li>
           <li>Responsive Anpassung von Inhaltsbereichen, Abständen und Komponenten für Desktop und mobile&nbsp;Endgeräte</li>
           <li>Visuelle Abstimmung der neuen Elemente mit der bestehenden&nbsp;Immobilienwebsite</li>
         </ul><div class="proj-chips"><span class="chip on">WordPress</span><span class="chip">Elementor</span><span class="chip">Frontend</span></div><a class="proj-link" href="https://brinkmann-company.de/" target="_blank" rel="noopener">Website ansehen ↗</a></div></div>
-<div class="proj reveal"><div class="proj-index">05</div><div class="proj-body"><h3>AMA Immobilien</h3><div class="proj-sub">SEOLabs · WordPress · Elementor</div><div class="device-showcase"><div class="device-desktop"><img src="projects/ama-desktop.jpg" alt="AMA Immobilien Desktop" loading="lazy"></div><div class="device-phone"><img src="projects/ama-mobile.jpg" alt="AMA Immobilien Mobil" loading="lazy"></div></div><ul class="proj-desc">
+<div class="proj reveal"><div class="proj-index">05</div><div class="proj-body"><h3>AMA Immobilien</h3><div class="proj-sub">SEOLabs · WordPress · Elementor</div><div class="device-showcase"><div class="device-desktop"><img src="projects/ama-desktop.webp" width="1440" height="900" alt="AMA Immobilien Desktop" loading="lazy"></div><div class="device-phone"><img src="projects/ama-mobile.webp" width="780" height="1328" alt="AMA Immobilien Mobil" loading="lazy"></div></div><ul class="proj-desc">
           <li>Entwicklung und Anpassung neuer <strong>Unterseiten und wiederverwendbarer Layouts</strong> mit WordPress und&nbsp;Elementor</li>
           <li>Technische Weiterentwicklung globaler Website Elemente wie <strong>Header und&nbsp;Footer</strong></li>
           <li>Responsive Umsetzung von Inhaltsbereichen und interaktiven&nbsp;Komponenten</li>
@@ -1847,7 +1879,7 @@ h1, h2, h3 { line-height: 1.15; }
         <div class="project-shot">
 
           <img
-            src="gartenmetall.jpg"
+            src="gartenmetall.webp" width="1600" height="789"
             alt="Screenshot der Gartenmetall Website"
           >
 
@@ -1897,7 +1929,7 @@ h1, h2, h3 { line-height: 1.15; }
         <div class="project-shot">
 
           <img
-            src="aston.jpg"
+            src="aston.webp" width="1600" height="763"
             alt="Screenshot der Aston Martin Hamburg Website"
           >
 
@@ -1946,7 +1978,7 @@ h1, h2, h3 { line-height: 1.15; }
         <div class="project-shot">
 
           <img
-            src="kew.jpg"
+            src="kew.webp" width="1600" height="783"
             alt="Screenshot der KEW Website"
           >
 
@@ -1996,7 +2028,7 @@ h1, h2, h3 { line-height: 1.15; }
         <div class="project-shot">
 
           <img
-            src="fuerstenberg.jpg"
+            src="fuerstenberg.webp" width="1600" height="800"
             alt="Screenshot der Fürstenberg Website"
           >
 
@@ -2677,6 +2709,10 @@ h1, h2, h3 { line-height: 1.15; }
       </div>
       <div class="footer-bottom">
         <span>© 2027 Simon Zenginel</span>
+        <nav class="footer-legal" aria-label="Rechtliches">
+          <a href="impressum.html">Impressum</a>
+          <a href="datenschutz.html">Datenschutz</a>
+        </nav>
       </div>
     </footer>
 
