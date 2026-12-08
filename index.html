@@ -1585,12 +1585,12 @@ h1, h2, h3 { line-height: 1.15; }
 #contact .footer-main { width: 100%; display: grid; grid-template-columns: minmax(0,1fr) auto; align-items: start; }
 #contact .footer-actions { display: flex; flex-direction: column; align-items: flex-end; gap: 18px; }
 #contact .footer-nav { position: static; width: auto; height: auto; background: transparent; padding: 0; border: 0; box-shadow: none; justify-content: flex-end; }
-#contact .footer-bottom { width: 100%; }
+#contact .footer-bottom { width: 100%; border-top: 1px solid rgba(250,250,249,.12); padding-top: 24px; }
 .footer-legal { display: flex; gap: 18px; }
 .footer-legal a { color: #aeb2ba; text-decoration: none; transition: color .2s ease; }
 .footer-legal a:hover { color: #fafaf9; }
 @media (min-width:861px) { main p, section p, .proj-desc li, .experience-desc { text-wrap: pretty; } section h1, section h2, section h3 { text-wrap: balance; } }
-@media (max-width:600px) { #contact .footer-main { grid-template-columns: 1fr; } #contact .footer-actions { align-items: flex-start; } }
+@media (max-width:600px) { #contact .footer-main { grid-template-columns: 1fr; } #contact .footer-actions { flex-direction: row; justify-content: space-between; align-items: center; width: 100%; } }
 /* MOBILE NAVIGATION (Hamburger) */
 .nav-toggle { display: none; }
 @media (max-width: 860px) {
