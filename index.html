@@ -28,11 +28,11 @@
 
 html {
   scroll-behavior: smooth;
-  scroll-padding-top: 82px;
+  scroll-padding-top: 61px; /* Höhe der fixierten Navigation im gescrollten Zustand */
 }
 
 section[id] {
-  scroll-margin-top: 82px;
+  scroll-margin-top: 0; /* Offset kommt bereits über scroll-padding-top */
 }
 
 body {
@@ -1559,6 +1559,21 @@ h1, h2, h3 { line-height: 1.15; }
 #contact .footer-bottom { width: 100%; }
 @media (min-width:861px) { main p, section p, .proj-desc li, .experience-desc { text-wrap: pretty; } section h1, section h2, section h3 { text-wrap: balance; } }
 @media (max-width:600px) { #contact .footer-main { grid-template-columns: 1fr; } #contact .footer-actions { align-items: flex-start; } }
+/* MOBILE NAVIGATION (Hamburger) */
+.nav-toggle { display: none; }
+@media (max-width: 860px) {
+  .nav-toggle { display: flex; flex-direction: column; justify-content: center; gap: 5px; width: 40px; height: 40px; margin-right: -8px; padding: 0 8px; background: none; border: 0; cursor: pointer; }
+  .nav-toggle span { display: block; width: 100%; height: 1.5px; background: var(--ink); border-radius: 2px; transition: transform .25s ease, opacity .2s ease; }
+  #nav.menu-open .nav-toggle span:nth-child(1) { transform: translateY(6.5px) rotate(45deg); }
+  #nav.menu-open .nav-toggle span:nth-child(2) { opacity: 0; }
+  #nav.menu-open .nav-toggle span:nth-child(3) { transform: translateY(-6.5px) rotate(-45deg); }
+  #nav.menu-open { background: rgba(250,250,249,.98); }
+  .nav-links { display: flex; position: absolute; top: 100%; left: 0; right: 0; flex-direction: column; gap: 0; padding: 6px 22px 14px; background: rgba(250,250,249,.98); border-bottom: 1px solid var(--line); box-shadow: 0 14px 28px rgba(20,23,31,.07); opacity: 0; visibility: hidden; transform: translateY(-6px); transition: opacity .2s ease, transform .2s ease, visibility .2s ease; }
+  #nav.menu-open .nav-links { opacity: 1; visibility: visible; transform: none; }
+  .nav-links li + li { border-top: 1px solid var(--line); }
+  .nav-links a { display: block; padding: 15px 0; font-size: 13px; }
+  .nav-links a::after { display: none; }
+}
 </style>
 </head>
 
@@ -1573,12 +1588,18 @@ h1, h2, h3 { line-height: 1.15; }
       SIMON<span>.</span>ZENGINEL
     </div>
 
-    <ul class="nav-links">
+    <ul class="nav-links" id="nav-links">
       <li><a href="#hero">Start</a></li>
       <li><a href="#projects">Projekte</a></li>
       <li><a href="#about">Über&nbsp;mich</a></li>
       <li><a href="#contact">Kontakt</a></li>
     </ul>
+
+    <button class="nav-toggle" type="button" aria-label="Menü öffnen" aria-expanded="false" aria-controls="nav-links">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
 
   </div>
 </nav>
@@ -3074,6 +3095,38 @@ if ('IntersectionObserver' in window) {
 
 }
 
+
+/* MOBILE MENU */
+
+const navToggle = document.querySelector('.nav-toggle');
+
+if (navToggle) {
+  const setMenu = open => {
+    nav.classList.toggle('menu-open', open);
+    navToggle.setAttribute('aria-expanded', String(open));
+    navToggle.setAttribute('aria-label', open ? 'Menü schließen' : 'Menü öffnen');
+  };
+
+  navToggle.addEventListener('click', () => {
+    setMenu(!nav.classList.contains('menu-open'));
+  });
+
+  navLinks.forEach(link => {
+    link.addEventListener('click', () => setMenu(false));
+  });
+
+  document.addEventListener('click', event => {
+    if (!nav.contains(event.target)) setMenu(false);
+  });
+
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape') setMenu(false);
+  });
+
+  window.addEventListener('resize', () => {
+    if (window.innerWidth > 860) setMenu(false);
+  });
+}
 
 /* SMOOTH SCROLLING */
 
